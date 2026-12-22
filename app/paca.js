@@ -562,4 +562,47 @@ frases:{
  34:['Antes de dividir, escribe qué va arriba y qué va abajo. En los costos, la inversión siempre arriba. Y en el último no olvides explicar el límite: es la parte que la gente se salta y vale puntos.','senalar']
  }}
 // fin 13
+,
+// sesión 14
+14:{
+ inicio:['¡Hola, pata! Hoy juntamos redes sociales y tienda en línea: del video que te atrapa hasta el pedido en tu puerta. Te cuento lo esencial.','saludar'],
+ cierre:['¡Pedido entregado! Ya sabes atraer, convertir y hacer que vuelvan. Rescata carritos en el laboratorio y después lúcete en el examen.','celebrar'],
+ d:{
+ 2:['Es usar las plataformas con estrategia: conocer a la gente, crear valor, conversar, captar demanda y cuidar relaciones. Comprar seguidores es llenar tu fiesta de maniquíes: se ve lleno, pero nadie baila ni compra.','senalar'],
+ 3:['Descubrimiento con videos y contenido útil; consideración con comparativas y testimonios verificables; conversión y fidelización con enlace, respuesta rápida y comunidad. Cada momento, su contenido. No le des el postre antes de la entrada.','senalar'],
+ 4:['Instagram y TikTok, visuales; Facebook y YouTube, comunidad y explicación; LinkedIn, relaciones B2B; WhatsApp Business, atención. No abras todas a la vez: seis mascotas nuevas el mismo día y no alimentas a ninguna.','pensar'],
+ 5:['Una entrevista sustenta; una impresión solo plantea una hipótesis. Quien vende puede jurar que conoce a su cliente, pero pregúntale por sus objeciones y su canal. Ahí se ve quién investigó y quién imaginó.','guino'],
+ 6:['De 30 a 45 consultas calificadas al mes, en 8 semanas. Calificada quiere decir que hay una necesidad y datos mínimos de contacto, con consentimiento. «Holi, info» a las tres de la mañana quizá no califique.','animar'],
+ 7:['Educar, demostrar, convertir y relacionar. Ve alternando. Una cuenta que solo dice «compra, compra, compra» es ese amigo que únicamente te escribe para venderte rifas.','senalar'],
+ 8:['Video corto: el beneficio en los primeros segundos. Carrusel: comparar o explicar pasos. Directo o historia: responder y mostrar lo que hay hoy. Si tu video arranca con medio minuto de logo girando, ya te deslizaron.','senalar'],
+ 9:['Lunes tutorial, miércoles comparativa y viernes oferta con condiciones. Se planifica qué, para quién y para qué, y luego se registran alcance, clics, consultas y ventas. Improvisar todos los días cansa más que planificar uno.','senalar'],
+ 10:['Antes: tono, preguntas frecuentes y tiempos de respuesta. Durante: escuchar, moderar con respeto y resolver. Después: registrar lo aprendido. Contestar molesto un comentario es ponerle ají a la herida, y encima en público.','pensar'],
+ 11:['Objetivo, público, creatividad, presupuesto, ubicación y destino. Si comparas dos mensajes, deja lo demás parecido. Si cambias foto, texto y horario a la vez, nunca sabrás cuál hizo el milagro.','pensar'],
+ 12:['Busca afinidad con tu audiencia, credibilidad y calidad de interacción. La colaboración pagada se identifica siempre. Y mide con códigos o tráfico etiquetado, porque los corazoncitos no pagan facturas, causa.','cabeza'],
+ 13:['Revisa comentarios, preguntas y reseñas públicas, clasifícalas y actúa. Si diez personas dicen que el envío demora, no es mala suerte: es un mensaje. Clasifica por producto, precio, entrega, confianza o experiencia.','senalar'],
+ 14:['Alcance es a cuántas personas o cuentas llegaste; interacción, cuántas reacciones, comentarios, guardados y compartidos hubo. Y revisa el denominador: dos tasas calculadas distinto no se pueden comparar, aunque ambas usen porcentaje.','senalar'],
+ 15:['420 entre 14,000, por 100, da 3%. Eso dice que la gente reaccionó, no que piensa comprar. A mí me gustan las fotos de yates y mírame, sigo en ojotas.','animar'],
+ 16:['Dos cuentas con los mismos 600 clics: entre 20,000 impresiones da 3% de CTR, y 900 soles entre 600 da S/ 1.50 por clic. Antes de subir el presupuesto, mira si esas visitas terminan comprando.','senalar'],
+ 17:['Comprar y vender mediante procesos digitales: catálogo, información, carrito, pago, entrega y posventa. No es solo tener web bonita. Si falta la entrega, tienes un álbum de fotos con precios.','senalar'],
+ 18:['La primera letra vende y la última compra. B2C, de empresa a consumidor; B2B, entre empresas; C2C, entre consumidores, como cuando vendes tu bici; D2C, la marca directo al consumidor.','guino'],
+ 19:['Tienda propia es vivir en tu casa: tú mandas, pero tú barres. Marketplace es alquilar un puesto donde ya pasa gente: hay público, y también reglas, comisiones y vecinos que venden lo mismo.','pensar'],
+ 20:['Descubres, preguntas y hasta compras a partir de la red social. Del video al mensaje, a la ficha y al pago seguro. Si preguntas «¿cuánto está?» y responden «por interno», la emoción se enfría, pe.','senalar'],
+ 21:['Información, confianza y llamada a la acción: I, C, C. Fotos fieles, precio total, cambios, garantía, reseñas auténticas y un botón visible. Una foto borrosa vende solo si ofreces fantasmas.','senalar'],
+ 22:['Pocos pasos, letras legibles, medios de pago apropiados y costos transparentes. Si para comprar una taza te piden crear cuenta, nombre de tu primera mascota y firma, la taza se queda ahí. Mide dónde abandonan.','cabeza'],
+ 23:['Informa métodos, confirma el pago y da soporte. Pide solo los datos necesarios y protégelos. Para enviar un par de medias no necesitas saber mi estado civil. Condiciones claras y reclamos bien atendidos.','senalar'],
+ 24:['Disponibilidad, plazo y costo realistas. Después inventario, preparación, despacho, seguimiento y devoluciones. Mejor prometer tres días y llegar en dos que al revés: la misma caja, dos historias.','senalar'],
+ 25:['Preguntas por Instagram, pagas en la web y recoges en tienda, sin explicar tu vida tres veces. Para eso, stock, precio y mensajes deben estar coordinados. El cliente ve una sola marca, no departamentos.','guino'],
+ 26:['Tráfico trae visitas, conversión las vuelve pedidos y retención hace que regresen. Si solo cuidas la primera, llenas una tina sin tapón: mucho caño abierto y nunca sube el agua.','senalar'],
+ 27:['36 entre 1,200, por 100, da 3%. Ahora compara por fuente y por dispositivo. El promedio engaña: con la cabeza en el horno y los pies en la refri, en promedio estás tibiecito.','animar'],
+ 28:['7,200 entre 60 pedidos son S/ 120 por pedido. Eso es lo que gasta en promedio cada compra, no lo que ganas. Úsalo junto con el volumen y la recurrencia para estimar ingresos.','senalar'],
+ 29:['El ROAS sale 5, ¡qué emoción! Pero de esos 5,000 soles, el 60% es costo variable. Quedan 2,000, y quitando los 1,000 de anuncios, 1,000. Y aún faltan los fijos. La espuma bajó, ahora se ve la chicha.','sorpresa'],
+ 30:['200 carritos y 70 compras: se quedaron 130 en el camino. 130 entre 200, por 100, da 65% de abandono. Posibles culpables: envío que aparece tarde, pago enredado o desconfianza. Son hipótesis, toca investigarlas.','pensar'],
+ 31:['Inventen una publicación bien floja y rescátenla. Miren ficha, reseñas y entrega: ¿qué duda le queda a quien compra? Cada mejora debe quitar una duda. Y nada de datos internos inventados.','pensar'],
+ 32:['El contenido despierta interés y la mensajería resuelve dudas. Dibujen el camino completo, desde que alguien ve el video hasta que recibe su pedido. Y verifiquen qué funciones existen acá, que no todo está disponible.','senalar'],
+ 33:['De la feria al celular: muestren origen y proceso, ordenen el catálogo y definan pagos y entregas. Pónganle un objetivo con número y fecha. El olor a chocolate todavía no se envía por mensaje, así que usen buenos videos.','animar'],
+ 34:['Solo presencia pública y con respeto, nada de meterse donde no los llamaron. Audiencia, propuesta, tres publicaciones, llamada a la acción y respuestas. Por cada hallazgo, muestren la prueba.','pensar'],
+ 35:['Lápiz y papel, nada de programar. Dibujen la ficha, el pago y la política de entrega, y denle el prototipo a otro equipo para que «compre» con el dedo. Donde el dedo dude, ahí hay que corregir.','animar'],
+ 36:['La solución está al costado, pero primero intenta sin mirar. CTR, CPC, conversión y ROAS: en cada una anota la fórmula antes. Hacer trampa en el solitario no tiene mucha gracia.','senalar']
+ }}
+// fin 14
 };
