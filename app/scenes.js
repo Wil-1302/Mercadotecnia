@@ -62,7 +62,7 @@ const mu=(k,dx,dy,i,z=1)=>`<g data-m="${k}" style="--mx:${dx}px;--my:${dy}px;--m
 const cr=(c,x,y,w,h,f,e='')=>`<g data-c="${c}" class="cr">${re(x,y-h,w,h,f,4,e)}</g>`;
 const fmt=(v,d=0)=>{const [a,b]=v.toFixed(d).split('.');return a.replace(/\B(?=(\d{3})+(?!\d))/g,',')+(b?'.'+b:'')};
 // número que cuenta hasta v cuando aparece su paso
-const N=(x,y,v,{z=26,c=K,pre='',suf='',d=0,de=0,a='middle'}={})=>`<text x="${x}" y="${y}" font-size="${z}" fill="${c}" text-anchor="${a}" class="li" data-v="${v}" data-de="${de}" data-d="${d}" data-pre="${pre}" data-suf="${suf}">${pre}${fmt(v,d)}${suf}</text>`;
+const N=(x,y,v,{z=26,c=K,pre='',suf='',d=0,de=0,tr=0,a='middle'}={})=>`<text x="${x}" y="${y}" font-size="${z}" fill="${c}" text-anchor="${a}" class="li" data-v="${v}" data-de="${de}" data-tr="${tr}" data-d="${d}" data-pre="${pre}" data-suf="${suf}">${pre}${fmt(v,d)}${suf}</text>`;
 const fr=(x,y,a,b,z=26,ca=K,cb=K)=>{const w=Math.max(String(a).length,String(b).length)*z*.56+14;return L(x,y-9,a,z,ca)+`<path d="M${x-w/2} ${y}h${w}" stroke-width="4" stroke-linecap="round"/>`+L(x,y+z,b,z,cb)};
 const taza=(c=W)=>`<path d="M16-8q14 0 12 10t-15 8" fill="none" stroke-width="5"/><path d="M-18-14h36l-5 32h-26z" fill="${c}"/><path d="M-18-14h36l-1 6h-34z" fill="${M}"/>`;
 const vapor=an('humo',`<path d="M-7-22q-6-8 0-14t0-13M7-22q-6-8 0-14t0-13" fill="none" stroke="${GR}" stroke-width="4" stroke-linecap="round"/>`);
@@ -207,7 +207,7 @@ const de=(n,q)=>MAPA[n]?.[q.k==='s'?q.x.n:q.k];
 const html=(n,q)=>{const m=de(n,q);if(!m)return'';return `<svg class="esc" viewBox="0 0 400 300" role="img" aria-label="Escena: ${(q.x?.t||'').replace(/"/g,'')}" stroke="${K}" stroke-width="3" stroke-linejoin="round">${typeof m==='function'?m():E[m[0]](m[1])}</svg>`};
 // muestra lo que toca en el paso k; Infinity enseña el estado final
 const pon=(t,v)=>{t.textContent=t.dataset.pre+fmt(v,+t.dataset.d)+t.dataset.suf};
-const cuenta=t=>{const id=t._id=(t._id||0)+1,v=+t.dataset.v,a=+t.dataset.de,t0=performance.now()+250,f=n=>{if(t._id!==id)return;const p=Math.min(1,Math.max(0,(n-t0)/1100)),q=1-(1-p)**3;pon(t,p<1?a+(v-a)*q:v);if(p<1)requestAnimationFrame(f)};pon(t,a);requestAnimationFrame(f)};
+const cuenta=t=>{const id=t._id=(t._id||0)+1,v=+t.dataset.v,a=+t.dataset.de,t0=performance.now()+250+(+t.dataset.tr||0),f=n=>{if(t._id!==id)return;const p=Math.min(1,Math.max(0,(n-t0)/1100)),q=1-(1-p)**3;pon(t,p<1?a+(v-a)*q:v);if(p<1)requestAnimationFrame(f)};pon(t,a);requestAnimationFrame(f)};
 const paso=(el,k)=>{if(!el)return;el.querySelectorAll('[data-m]').forEach(e=>e.classList.toggle('mo',k>=+e.dataset.m));el.querySelectorAll('[data-c]').forEach(e=>{const c=+e.dataset.c,h=e.dataset.h,ve=c<=k&&(h==null||k<+h),antes=e.classList.contains('ve');e.classList.toggle('ve',ve);e.classList.toggle('ya',c===k);
  if(ve&&(!antes||k===1/0))e.querySelectorAll('[data-v]').forEach(t=>{if(t.closest('[data-c]')!==e)return;if(c===k&&!RQ?.matches)cuenta(t);else{t._id=(t._id||0)+1;pon(t,+t.dataset.v)}})})};
 // caja de piezas para los archivos de app/esc
