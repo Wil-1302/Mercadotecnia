@@ -351,4 +351,49 @@ frases:{
  37:['Imagina que el emprendimiento es tuyo y la plata sale de tu bolsillo. Compara los dos caminos con cinco criterios y elige una cobertura. No hay premio por la más valiente, sino por la mejor sustentada.','pensar']
  }}
 // fin 8
+,
+// sesión 9
+9:{
+ inicio:['¡Qué bueno verte por aquí! Hoy terminamos de elegir el mercado meta, con siete pasos y cuatro formas de cubrirlo. Te cuento lo esencial.','saludar'],
+ cierre:['¡Tremendo trabajo! Ya sabes elegir segmento, probar la decisión y escoger la cobertura. Mueve los pesos en el laboratorio y después demuéstralo en el examen.','celebrar'],
+ d:{
+ 2:['La misión es decidir a quién servir y con cuánta amplitud, según los recursos que tienes. La evidencia será una matriz multicriterio y una propuesta de cobertura. Nada de «me late»: aquí se demuestra.','senalar'],
+ 3:['Una sede, tres empleados y poca publicidad. Imagínate a esas tres personas atendiendo a estudiantes, docentes y visitantes, cada quien con su pedido especial. ¿Un mensaje para todos o propuestas distintas? Tú decides y sustentas.','pensar'],
+ 4:['El perfil te cuenta cómo es el cliente; la cobertura, a cuántos grupos atiendes y de qué manera. No los mezcles: una cosa es la foto del invitado y otra, cuántas invitaciones vas a imprimir.','guino'],
+ 5:['Es evaluar qué tan atractivo es un segmento y qué tanto encaja contigo. Puedes escoger uno, varios o un mercado amplio. Lo único prohibido es escoger con los ojos cerrados: se pide evidencia y supuestos claros.','senalar'],
+ 6:['Segmentar ya lo hicimos, posicionar viene después, y hoy le toca a la T: seleccionar. Es el relleno del alfajor: todos miran las tapas, pero ahí está lo bueno.','senalar'],
+ 7:['Pon la cancha con sus cuatro líneas: categoría, territorio, necesidad y compradores. Aquí es capacitación técnica en Lima. Y evita segmentos que se pisan, porque terminas contando a la misma persona dos veces.','senalar'],
+ 8:['Se multiplica en cadena: 1,000 por 30% por 20% son 60 compradores estimados. Y no olvides que «sí, me interesa» no es una venta. Pregúntale a quien organizó un reencuentro del colegio y contó los que fueron.','animar'],
+ 9:['Antes de decir «esto está creciendo», muestra la fuente y el periodo. En los cursos híbridos, por ejemplo, mira matrículas históricas. Que tres amigos hablen de algo no es tendencia, es una sobremesa.','pensar'],
+ 10:['Mira rivales, sustitutos, diferenciación y poder de negociación. A la academia también le compiten los cursos gratuitos, aunque no tengan local. Y si no ves competencia, investiga más: eso no prueba que haya oportunidad.','cabeza'],
+ 11:['Cuatro verbos: contactar, distribuir, atender y cobrar. Los cuatro, ¿ah? Que si haces todo menos cobrar, ya no es negocio, es voluntariado. Considera el acceso digital y también el físico.','senalar'],
+ 12:['Que el segmento sea lindo no basta: tiene que calzar con tus recursos, capacidades, objetivos y reputación. Un taller pequeño puede lucirse en un nicho industrial. Es saber bailar huaino y no meterse a un concurso de tango, pe.','pensar'],
+ 13:['Cien soles de precio menos 55 de costo variable deja 45 por venta. Eso no es ganancia todavía: con esos 45 vas pagando los costos fijos. También cuentan la adquisición y la retención de clientes.','senalar'],
+ 14:['Los pesos otra vez: 20, 15, 15, 20, 20 y 10. Suman 100%, siempre. Cántalos como número de teléfono y se te quedan. Y en competencia, la nota alta es el escenario más favorable para ti.','senalar'],
+ 15:['Es la misma matriz de la sesión 8: A con 3.85 y B con 3.65. Con estos pesos se prioriza A. Lo gana por poquito, como quien llega al bus cuando ya cierra la puerta: verifica los datos.','animar'],
+ 16:['¡Se volteó el partido! Crecimiento sube a 30%, acceso baja a 5%, y B gana 3.95 a 3.55. Las notas no cambiaron, cambió lo que te importa. Por eso la decisión depende de tus prioridades.','sorpresa'],
+ 17:['Cuatro caminos: indiferenciada, diferenciada, concentrada y micromarketing. Y no es tatuaje, se puede cambiar: muchas empresas empiezan en un nicho y luego crecen a varios segmentos.','senalar'],
+ 18:['Piensa en la sal: casi todos la usan más o menos para lo mismo, así que una oferta general funciona. Gana en simplicidad y arriesga pertinencia. Nadie ha pedido una sal edición especial para zurdos.','guino'],
+ 19:['Un banco no le ofrece lo mismo a un estudiante, a un trabajador y a una empresa. Cada grupo recibe su propuesta. Más ajuste, sí, pero también más complejidad que coordinar. Más hijos, más loncheras.','senalar'],
+ 20:['Software solo para pequeños laboratorios: suena chiquito, pero ahí son los que saben. La ventaja es la especialización y el riesgo es la dependencia. Todos los huevos en una canasta, así que cuida bien la canasta.','senalar'],
+ 21:['El restaurante mira su zona de oficinas y ajusta menú y horario. A la una del día nadie ahí quiere un plato que demore una hora. Para eso necesitas datos locales y capacidad para operar distinto.','pensar'],
+ 22:['Va persona por persona, según preferencias y comportamiento autorizado, como cuando te recomiendan contenidos. Subraya la palabra «autorizado». Y no lo confundas con segmentos fijos: aquí la sugerencia cambia contigo.','pensar'],
+ 23:['Mira la escalera de adaptación: masiva, poca; diferenciada, varias propuestas; nicho, foco; y micro, detalle finito. Ahora viene la pregunta con billetera flaca: ¿cuál conviene si hay poco presupuesto?','pensar'],
+ 24:['Cinco factores: recursos, variabilidad del producto, heterogeneidad del mercado, ciclo de vida y competidores. No hay una estrategia campeona del mundo. La mejor es la que te queda a ti, como los lentes.','senalar'],
+ 25:['Recomendaciones y catálogo para gustos muy distintos: buen ejemplo para analizar cómo se adapta la experiencia. Pero cómo ordena sus segmentos por dentro no lo sabemos. Decir «no hay evidencia» también es responder bien.','guino'],
+ 26:['Un marketplace amplio, con categorías y búsquedas que cambian según lo que haces. Sirve para debatir amplitud y personalización. Eso sí, que sea conocido no prueba que cada segmento sea rentable. La fama no paga la luz.','pensar'],
+ 27:['Una marca de alcance amplio que puede variar experiencias y ofertas según el contexto. Compara adaptación local y programas de relación. Y separa en dos columnas lo que se ve en público y lo que tú imaginas.','pensar'],
+ 28:['Tres segmentos, y se eligen profesionales solo si hay experiencia docente y horario nocturno viable. Fíjate en ese «si», que carga todo el peso. Entrevistas y piloto antes de alquilar el local, no después.','senalar'],
+ 29:['El margen es 60 soles por matrícula. 6,000 entre 60 da 100 matrículas: ahí quedas a mano. Recién desde la 101 empieza la utilidad. La número cien no te hace rico, pero deja dormir.','senalar'],
+ 30:['Con S/ 2,000 y un producto especializado, la idea es concentrarse en clientes técnicos de una zona. Primero enfoque y acceso, luego el alcance nacional. Si gritas bajito en un estadio, nadie te oye; en una sala, todos.','animar'],
+ 31:['Errores de antología: elegir solo por tamaño, inventar conversiones, ignorar competencia y confundir tus gustos con evidencia. Que a ti te encante el helado de lúcuma con queso no lo vuelve un segmento, causa.','cabeza'],
+ 32:['Mercado meta es la elección justificada; cobertura, la amplitud y la adaptación. Evalúa atractivo, ajuste, costos, riesgos y ética. Y piensa en esto: ¿qué dato te haría cambiar de decisión? Quien no lo sabe, no decidió, se encaprichó.','pensar'],
+ 33:['Tres segmentos, pesos, notas y ranking. Que uno calcule y otro revise, porque el primer error siempre se esconde del que lo cometió. Y expliquen en palabras lo que salió en números.','animar'],
+ 34:['Tres perfiles de compradores de snacks y cuatro formas de cubrirlos. Compárenlas en costos y pertinencia, una por una. Se permite traer snacks para inspirarse, pero la decisión se argumenta con la boca vacía.','pensar'],
+ 35:['Hoy son comité, así que cara seria y preguntas buenas. Cada equipo presenta mercado meta, estrategia y riesgos, y los demás cuestionan evidencia, acceso y margen. Critiquen la idea, nunca a la persona.','senalar'],
+ 36:['Haz dos filas, X e Y, y usa los pesos de la diapositiva 14. Multiplica con calma y suma al final. Después defiende tu resultado, sea cual sea, explicando qué le importa más a la empresa.','animar'],
+ 37:['Personas, interés, conversión y ticket: la misma cadena de antes. Escribe qué es cada número para que no se te crucen los cables. Y guarda un rato para la segunda parte: qué costos y qué periodo faltan.','senalar'],
+ 38:['Un distrito, una empresa pequeña y comida saludable. Propón cobertura, canal, mensaje y métrica, y que los cuatro se lleven bien entre sí. Luego cuenta qué alternativa dejaste en la banca y por qué.','pensar']
+ }}
+// fin 9
 };
