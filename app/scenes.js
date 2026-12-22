@@ -39,7 +39,7 @@ const tienda=(w,h,c,t,i='')=>`${re(0,0,w,h,CR,3)}${i}${g(-6,-8,toldo(w+12,c))}${
 const edif=(w,h,c)=>`${re(0,-h,w,h,c,2)}${Array.from({length:Math.floor((h-12)/22)},(_,j)=>Array.from({length:Math.floor((w-6)/18)},(_,i)=>re(8+i*18,-h+10+j*22,9,12,'#ffe9a8',1,'stroke-width="2"')).join('')).join('')}`;
 const flecha=(x1,y1,x2,y2,c=R,q=0)=>{const mx=(x1+x2)/2,my=(y1+y2)/2+q,a=Math.atan2(y2-my,x2-mx),f=z=>`${(x2-11*Math.cos(a+z)).toFixed(1)} ${(y2-11*Math.sin(a+z)).toFixed(1)}`;return `<path d="M${x1} ${y1}Q${mx} ${my} ${x2} ${y2}" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" class="flu"/><path d="M${f(.55)}L${x2} ${y2}L${f(-.55)}" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`};
 const cart=(x,y,t,c=K,z=16)=>{const w=t.length*z*.56+20;x=Math.max(w/2+5,Math.min(395-w/2,x));return `${re(x-w/2,y-z*.95,w,z*1.6,c,z*.8,NS)}${T(x,y+z*.32,t,z,c===Y||c===W?K:W)}`};
-const suelo=(y=252,c='#e9c98f')=>`<path d="M-10 ${y}h420v60h-420z" fill="${c}" ${NS}/><path d="M-10 ${y}h420"/>`;
+const suelo=(y=252,c='#e9c98f')=>`<path d="M-10 ${y}h420v${320-y}h-420z" fill="${c}" ${NS}/><path d="M-10 ${y}h420"/>`;
 const cielo=(c='#dcefff')=>`<rect x="-10" y="-10" width="420" height="320" fill="${c}" ${NS}/>`;
 const nubes=an('nubes',g(60,44,`<path d="M-26 8q-12-2-8-12 8-8 14-2 6-14 20-6 14-4 16 8 12 2 6 12z" fill="${W}" ${NS}/>`)+g(300,30,`<path d="M-26 8q-12-2-8-12 8-8 14-2 6-14 20-6 14-4 16 8 12 2 6 12z" fill="${W}" ${NS}/>`));
 const mesa=(x,y,w,c=M)=>`${re(x,y,w,12,c,3)}<path d="M${x+10} ${y+12}v${252-y-12}M${x+w-10} ${y+12}v${252-y-12}" stroke-width="7"/>`;
@@ -47,6 +47,64 @@ const signo=(x,y,z=34,c=R)=>L(x,y,'?',z,c);
 const chispas=(x,y)=>an('chis',[0,60,120,180,240,300].map(a=>`<path d="M${x+24*Math.cos(a*Math.PI/180)} ${y+24*Math.sin(a*Math.PI/180)}L${x+34*Math.cos(a*Math.PI/180)} ${y+34*Math.sin(a*Math.PI/180)}" stroke="${Y}" stroke-width="5" stroke-linecap="round"/>`).join(''));
 // anuncio de una marca inventada: jugos «Yaku»
 const anuncio=(w,h)=>`<svg x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" viewBox="0 0 120 70" preserveAspectRatio="xMidYMid slice">${re(0,0,120,70,Y,0,NS)}<g class="an1">${ci(92,34,40,O,NS)}${g(92,38,`<path d="M-12-20h24l-4 38h-16z" fill="${W}"/><path d="M-10-6h20l-2 22h-16z" fill="${R}" ${NS}/><path d="M2-20l6-14" stroke="${K}" stroke-width="4"/>`)}${L(40,32,'Yaku',25,R)}${T(39,50,'jugo de fruta',11)}</g><g class="an2">${re(0,0,120,70,R,0,NS)}${L(60,32,'¡Prueba',21,W)}${L(60,56,'Yaku!',24,Y)}</g></svg>`;
+
+// ---------- más piezas (sesiones 2 a 16) ----------
+const fo=(c='#dcefff',s='#e9c98f',y=252)=>cielo(c)+suelo(y,s);
+// busto pequeño para multitudes
+const bu=(c=B,s='#d99b6c',h='#2b1a12')=>`<path d="M-12 12q0-15 12-15t12 15z" fill="${c}"/>${ci(0,-11,8.5,s)}<path d="M-8.500-13q0-8 8.500-8t8.500 8q-4-4-8.500-4t-8.500 4z" fill="${h}" ${NS}/>`;
+const rep=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const reja=(n,col,x,y,dx,dy,f)=>rep(n,i=>g(x+(i%col)*dx,y+Math.floor(i/col)*dy,f(i)));
+// llega volando desde (dx,dy) en el paso c
+const ll=(c,dx,dy,i,h)=>`<g data-c="${c}"${h!=null?` data-h="${h}"`:''} class="ll" style="--dx:${dx}px;--dy:${dy}px">${i}</g>`;
+// siempre visible; en el paso k se mueve a (dx,dy) y cambia de tamaño
+const mu=(k,dx,dy,i,z=1)=>`<g data-m="${k}" style="--mx:${dx}px;--my:${dy}px;--mz:${z}">${i}</g>`;
+// crece desde abajo en el paso c
+const cr=(c,x,y,w,h,f,e='')=>`<g data-c="${c}" class="cr">${re(x,y-h,w,h,f,4,e)}</g>`;
+const fmt=(v,d=0)=>{const [a,b]=v.toFixed(d).split('.');return a.replace(/\B(?=(\d{3})+(?!\d))/g,',')+(b?'.'+b:'')};
+// número que cuenta hasta v cuando aparece su paso
+const N=(x,y,v,{z=26,c=K,pre='',suf='',d=0,de=0,a='middle'}={})=>`<text x="${x}" y="${y}" font-size="${z}" fill="${c}" text-anchor="${a}" class="li" data-v="${v}" data-de="${de}" data-d="${d}" data-pre="${pre}" data-suf="${suf}">${pre}${fmt(v,d)}${suf}</text>`;
+const fr=(x,y,a,b,z=26,ca=K,cb=K)=>{const w=Math.max(String(a).length,String(b).length)*z*.56+14;return L(x,y-9,a,z,ca)+`<path d="M${x-w/2} ${y}h${w}" stroke-width="4" stroke-linecap="round"/>`+L(x,y+z,b,z,cb)};
+const taza=(c=W)=>`<path d="M16-8q14 0 12 10t-15 8" fill="none" stroke-width="5"/><path d="M-18-14h36l-5 32h-26z" fill="${c}"/><path d="M-18-14h36l-1 6h-34z" fill="${M}"/>`;
+const vapor=an('humo',`<path d="M-7-22q-6-8 0-14t0-13M7-22q-6-8 0-14t0-13" fill="none" stroke="${GR}" stroke-width="4" stroke-linecap="round"/>`);
+const lap=(i='',z=1)=>`<g transform="scale(${z})">${re(-40,-50,80,52,K,5)}${re(-35,-45,70,42,'#d9efff',2,NS)}${i}<path d="M-50 6h100" stroke-width="8" stroke-linecap="round"/></g>`;
+const reloj=(r=22,c=W)=>`${ci(0,0,r,c)}<path d="M0 0V${-r*.65}" stroke-width="4" stroke-linecap="round" class="gira"/><path d="M0 0h${r*.45}" stroke-width="4" stroke-linecap="round"/>`;
+const cal=(t,c=R)=>`${re(-24,-22,48,46,W,5)}${re(-24,-22,48,14,c,5)}<path d="M-12-27v9M12-27v9" stroke-width="4" stroke-linecap="round"/>${L(0,16,t,String(t).length>3?13:20)}`;
+const camion=(c=R,t='')=>`${re(-52,-46,66,42,c,4)}${t?T(-19,-20,t,14,W):''}<path d="M14-34h20l14 16v14h-34z" fill="${Y}"/><path d="M20-28h12l8 10h-20z" fill="#d9efff"/>${[-34,-2,34].map(x=>ci(x,-2,9,K)+ci(x,-2,3.500,W,NS)).join('')}`;
+const auto=(c=B)=>`<path d="M-44-6v-14l14-3 12-15h26l14 15 20 4v13z" fill="${c}"/><path d="M-22-23l8-10h9v10zM1-33h8l9 10H1z" fill="#d9efff"/>${ci(-24,-5,9,K)}${ci(24,-5,9,K)}`;
+const moto=(c=R)=>`${ci(-26,-10,12,W)}${ci(28,-10,12,W)}<path d="M-26-10l14-18h24l16 18M12-28l4-16h-9" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-20-32h28l6 12h-28z" fill="${c}"/>`;
+const bici=(c=VE)=>`${ci(-24,-12,13,'none')}${ci(24,-12,13,'none')}<path d="M-24-12L-8-34H14L24-12M-8-34L4-12 14-34M-24-12H4M14-34l-3-10h9M-8-34l-2-7h-7" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`;
+const sobre=(c=W)=>`${re(-24,-16,48,32,c,4)}<path d="M-24-13L0 5l24-18" fill="none"/>`;
+const play=(c=R)=>`${re(-28,-20,56,40,c,8)}<path d="M-7-10l18 10-18 10z" fill="${W}"/>`;
+const dedo=`<path d="M0 0l22 10-9 4 7 12-6 3-7-12-7 7z" fill="${W}"/>`;
+const megaf=(c=Y)=>`<path d="M-8-8l34-16v48l-34-16z" fill="${c}"/>${re(-20,-9,14,18,W,3)}<path d="M-14 9l4 15h8l-4-15" fill="${W}"/>`;
+const candado=(c=Y)=>`<path d="M-10-4v-8q0-11 10-11t10 11v8" fill="none" stroke-width="6"/>${re(-16,-5,32,26,c,5)}${ci(0,6,4,K,NS)}`;
+const escudo=(c=VE)=>`<path d="M0-24q12 9 24 7 0 30-24 42-24-12-24-42 12 2 24-7z" fill="${c}"/>`;
+const diana=(r=34)=>`${ci(0,0,r,R)}${ci(0,0,r*.7,W)}${ci(0,0,r*.38,R)}`;
+const dardo=`<path d="M0 0l34-26" stroke-width="5" stroke-linecap="round"/><path d="M34-26l12-2-6 10z" fill="${Y}"/>`;
+const casa=(c=O)=>`${re(-24,-26,48,38,CR,2)}<path d="M-31-24L0-50l31 26z" fill="${c}"/>${re(-7,-8,14,20,M,2)}`;
+const bolsa=(c=R,t='')=>`<path d="M-20-14h40l4 38h-48z" fill="${c}"/><path d="M-9-14q0-14 9-14t9 14" fill="none"/>${t?T(0,12,t,12,W):''}`;
+const carro=(c=B)=>`<path d="M-32-24h10l7 28h32l8-21h-42" fill="${c}" stroke-linejoin="round"/>${ci(-10,14,5.500,K)}${ci(12,14,5.500,K)}`;
+const zapa=(c=R)=>`<path d="M-26-10q10 5 16-6l24 14q14 1 14 12h-54z" fill="${c}"/><path d="M-26 10h54" stroke="${W}" stroke-width="5"/><path d="M-6-8l6-5M2-3l6-5" stroke="${W}" stroke-width="3"/>`;
+const pan=`<path d="M-24 6q-4-22 24-22t24 22q-24 8-48 0z" fill="${O}"/><path d="M-10-10l5 10M2-13l5 11M13-9l3 8" stroke="${M}"/>`;
+const copa=(c=Y)=>`<path d="M-18-26h36q0 32-18 36-18-4-18-36z" fill="${c}"/><path d="M-18-21q-14 0-8 14 4 6 13 6M18-21q14 0 8 14-4 6-13 6" fill="none" stroke-width="4"/><path d="M0 10v11" stroke-width="7"/>${re(-14,20,28,9,M,3)}`;
+const pieza=(c)=>`<path d="M-22-22h15q-5-13 7-13t7 13h15v15q13-5 13 7t-13 7v15h-44z" fill="${c}"/>`;
+const botella=(c='#d9efff')=>`${re(-10,-14,20,38,c,5)}${re(-6,-24,12,11,B,2)}${re(-10,-2,20,12,W,0)}`;
+const frasco=(c=P)=>`${re(-12,-10,24,28,c,4)}${re(-9,-19,18,10,W,2)}<path d="M-5 4h10M0-1v10" stroke="${W}" stroke-width="4"/>`;
+const mundo=(r=30)=>`${ci(0,0,r,'#8fd0ff')}<path d="M${-r*.7}-${r*.3}q${r*.4}-${r*.5} ${r*.7} 0t-${r*.3} ${r*.6}q-${r*.5} 0-${r*.4}-${r*.6}zM${r*.2} ${r*.1}q${r*.5}-${r*.3} ${r*.55} ${r*.1}t-${r*.4} ${r*.5}z" fill="${VE}"/>`;
+const pc=(t,c=B,w=92)=>`${re(-w/2,-17,w,34,c,9)}${T(0,6,t,14,c===Y||c===W||c===CR?K:W)}`;
+// bocadillo con una o dos líneas, con el pico hacia (px)
+const glo=(x,y,t,u='',px=0,z=14,c=W)=>{const w=Math.max(t.length,u.length)*z*.55+22,h=u?z*2.6+8:z+16;return `${pa(`M${x+px*.5-7} ${y+h/2-3}l${px*.5+7} 17 ${-px*.5+7}-17z`,c)}${re(x-w/2,y-h/2,w,h,c,11)}<path d="M${x+px*.5-5} ${y+h/2-1}h10" stroke="${c}" stroke-width="5"/>${u?T(x,y-z*.25,t,z)+T(x,y+z*1.05,u,z):T(x,y+z*.35,t,z)}`};
+// cabeza de perfil: lo que va dentro ocupa la mente
+const mente=(i='',c='#ffd9a8')=>`<path d="M-62 118V74Q-104 44-98-12-88-92 0-94 88-92 92-20l18 34q4 9-8 10l-8 1v22q0 20-22 19l-24-2v54z" fill="${c}"/><path d="M-78-18Q-72-76-4-78 66-76 70-18 66 26 0 28-72 26-78-18z" fill="${W}"/>${i}`;
+// embudo de n niveles con sus colores
+const embudo=(x,y,w,h,cs)=>cs.map((c,i)=>{const n=cs.length,a=w*(1-i/(n+.6)),b=w*(1-(i+1)/(n+.6)),k=h/n;return `<g data-c="${i}"><path d="M${x-a/2} ${y+i*k}h${a}l${(b-a)/2} ${k-4}h${-b}z" fill="${c}"/></g>`}).join('');
+const curva=(d,c=R,w=6)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`;
+const ejes=(x,y,w,h)=>`<path d="M${x} ${y-h}V${y}H${x+w}" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`;
+const panel=(x,y,w,h,c=W,t='',ct=K)=>`${re(x,y,w,h,c,10)}${t?`${re(x,y,w,24,ct,10)}${re(x+1.500,y+14,w-3,10,ct,0,NS)}${T(x+w/2,y+17,t,14,ct===Y?K:W)}`:''}`;
+// nube de pensamiento que conserva su forma a cualquier tamaño
+const nub=(w,h,i='')=>`<path transform="scale(${w/100} ${h/60})" vector-effect="non-scaling-stroke" d="M-30 26q-20 0-19-16-1-12 10-14-2-18 18-18 8-10 22-5 16-6 24 8 20 0 20 16 8 8 0 18-6 13-22 11z" fill="${W}"/>${i}`;
+const cara=(m='feliz',c=Y)=>`${ci(0,0,11,c)}${ci(-4,-2,1.800,K,NS)}${ci(4,-2,1.800,K,NS)}<path d="${{feliz:'M-5 3q5 6 10 0',triste:'M-5 6q5-6 10 0',neutro:'M-4 5h8'}[m]}" fill="none" stroke-width="2.200" stroke-linecap="round"/>`;
+const RQ=matchMedia?.('(prefers-reduced-motion:reduce)');
 
 const E={};
 // ---------- sesión 1 ----------
@@ -146,8 +204,13 @@ const MAPA={1:{intro:['mercado',{t:'Sesión 1: ¡empezamos!'}],q:['pausa'],fin:[
  2:['proceso'],3:['publicidad'],4:['intercambio'],5:['hambre'],6:['balanza'],7:['tres'],8:['cafeteria'],9:['polos'],10:['linea'],11:['fabrica'],12:['aparato'],13:['vendedor'],14:['escucha'],15:['social'],16:['focos'],17:['clasifica',{it:ic1.map(x=>[x])}],18:['hambre',{comida:'sushi',precio:'S/ 35',quien:'Ana',cc:P,pt:'largo'}],19:['aparato',{app:1,simple:1}],20:['cohete'],21:['postres'],22:['libreria'],23:['clasifica',{it:ic1.map(x=>[x]),duda:1}],24:['balanza',{a:['Imagen','Trato'],b:['Precio','Espera'],mejora:'Mejora: reserva por mensaje',ia:1,ib:2,im:3}],25:['verdad'],26:['tarea']}};
 const de=(n,q)=>MAPA[n]?.[q.k==='s'?q.x.n:q.k];
 // html de la escena de un paso, o vacío si esa sesión todavía no tiene
-const html=(n,q)=>{const m=de(n,q);if(!m)return'';return `<svg class="esc" viewBox="0 0 400 300" role="img" aria-label="Escena: ${(q.x?.t||'').replace(/"/g,'')}" stroke="${K}" stroke-width="3" stroke-linejoin="round">${E[m[0]](m[1])}</svg>`};
+const html=(n,q)=>{const m=de(n,q);if(!m)return'';return `<svg class="esc" viewBox="0 0 400 300" role="img" aria-label="Escena: ${(q.x?.t||'').replace(/"/g,'')}" stroke="${K}" stroke-width="3" stroke-linejoin="round">${typeof m==='function'?m():E[m[0]](m[1])}</svg>`};
 // muestra lo que toca en el paso k; Infinity enseña el estado final
-const paso=(el,k)=>{if(!el)return;el.querySelectorAll('[data-c]').forEach(e=>{const c=+e.dataset.c,h=e.dataset.h;e.classList.toggle('ve',c<=k&&(h==null||k<+h));e.classList.toggle('ya',c===k)})};
-window.ESCENAS={html,paso,de,E,MAPA};
+const pon=(t,v)=>{t.textContent=t.dataset.pre+fmt(v,+t.dataset.d)+t.dataset.suf};
+const cuenta=t=>{const id=t._id=(t._id||0)+1,v=+t.dataset.v,a=+t.dataset.de,t0=performance.now()+250,f=n=>{if(t._id!==id)return;const p=Math.min(1,Math.max(0,(n-t0)/1100)),q=1-(1-p)**3;pon(t,p<1?a+(v-a)*q:v);if(p<1)requestAnimationFrame(f)};pon(t,a);requestAnimationFrame(f)};
+const paso=(el,k)=>{if(!el)return;el.querySelectorAll('[data-m]').forEach(e=>e.classList.toggle('mo',k>=+e.dataset.m));el.querySelectorAll('[data-c]').forEach(e=>{const c=+e.dataset.c,h=e.dataset.h,ve=c<=k&&(h==null||k<+h),antes=e.classList.contains('ve');e.classList.toggle('ve',ve);e.classList.toggle('ya',c===k);
+ if(ve&&(!antes||k===1/0))e.querySelectorAll('[data-v]').forEach(t=>{if(t.closest('[data-c]')!==e)return;if(c===k&&!RQ?.matches)cuenta(t);else{t._id=(t._id||0)+1;pon(t,+t.dataset.v)}})})};
+// caja de piezas para los archivos de app/esc
+const Z={K,R,B,Y,V,O,P,CR,W,GR,VE,M,NS,g,an,en,T,L,re,ci,pa,per,burger,sushi,cel,moneda,billetera,nube:nub,cara,caja,polo,lupa,hoja,foco,cora,estre,engr,chk,eq,arbol,toldo,tienda,edif,flecha,cart,suelo,cielo,nubes,mesa,signo,chispas,anuncio,vasito,fo,bu,rep,reja,ll,mu,cr,fmt,N,fr,taza,vapor,lap,reloj,cal,camion,auto,moto,bici,sobre,play,dedo,megaf,candado,escudo,diana,dardo,casa,bolsa,carro,zapa,pan,copa,pieza,botella,frasco,mundo,pc,glo,mente,embudo,curva,ejes,panel};
+window.ESCENAS={html,paso,de,E,MAPA,Z};
 }
