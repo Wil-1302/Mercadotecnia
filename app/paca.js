@@ -521,4 +521,45 @@ frases:{
  35:['Ve como cliente de incógnito: compra, pregunta, espera y anota. Canal actual, dos competidores, promoción y experiencia. Luego propón una mejora que una plaza y promoción. Lentes oscuros opcionales.','animar']
  }}
 // fin 12
+,
+// sesión 13
+13:{
+ inicio:['¡Conéctate, que empezamos! Hoy entramos al marketing digital: canales, herramientas y unas cuentas facilitas. Te cuento lo esencial.','saludar'],
+ cierre:['¡Asu mare, cuánta sigla domada! CTR, CPC, CPL, ROAS y CAC ya comen de tu mano. Repite las cuentas en el laboratorio y ve por ese examen.','celebrar'],
+ d:{
+ 2:['Es marketing usando canales, tecnologías y datos digitales. Incluye investigar, captar, convertir, fidelizar y atender. Publicar una foto con frase motivadora y desaparecer dos meses no alcanza.','senalar'],
+ 3:['La radio, los eventos y la publicidad física no están peleados con la web y las redes. Se combinan según dónde está el cliente y qué quiere lograr. Tu tío escucha radio y te manda audios de cuatro minutos: es híbrido.','pensar'],
+ 4:['Propios: tu web, tu tienda, tu base con consentimiento. Pagados: anuncios. Ganados: reseñas y menciones que salen solas. Es tu casa, el hotel que pagas y el amigo que te aloja porque le caes bien.','senalar'],
+ 5:['Paid, owned y earned: pagado, propio y ganado. En el pagado compras alcance, en el propio controlas el mensaje y en el ganado recibes confianza. Eso sí, no controlas lo que dirán. Ahí toca portarse bien.','senalar'],
+ 6:['Descubrir, considerar, convertir, vivir la experiencia y fidelizar. Cada etapa pide otro mensaje, canal y métrica. Pedir la compra en el primer video es proponer matrimonio en el primer saludo.','senalar'],
+ 7:['De 40 a 55 pedidos web al mes, en 60 días. Se entiende, se mide y tiene fecha. «Tener más presencia» no se puede medir: hasta un fantasma tiene presencia.','animar'],
+ 8:['Es un perfil hipotético construido con investigación: necesidades, objeciones, canales, contexto y comportamiento. Si lo inventas de la nada, creaste un amigo imaginario. Y no reemplaza a los datos reales.','pensar'],
+ 9:['Clara, rápida, cómoda en el celular y accesible. Con un botón que se vea y un contacto fácil de encontrar. Si para comprar hay que cerrar cinco ventanitas, la gente cierra la sexta: tu página.','cabeza'],
+ 10:['Es trabajar para que te encuentren en los buscadores sin pagar por anuncio: intención de búsqueda, contenido útil, títulos y estructura técnica. No es inmediato ni garantizado. Paciencia, como quien espera que madure la palta.','senalar'],
+ 11:['Son anuncios ligados a lo que la gente busca. Eliges palabras clave, presupuesto, anuncio y página de destino. Compara el costo por resultado, no solo los clics. Y cuando dejas de pagar, se apaga el letrero.','senalar'],
+ 12:['SEO es sembrar tu huerto; SEM es comprar las verduras hoy. Uno tarda, el otro cuesta cada vez. La academia combina los dos: guía gratuita para lo orgánico y campaña pagada para la inscripción.','guino'],
+ 13:['Crea información útil que atraiga y acompañe: artículos, videos, guías, demostraciones. Importa más que sirva a que haya montones. Un buen tutorial le gana a treinta «feliz lunes» con florecitas.','senalar'],
+ 14:['Sirven para conversar, descubrir y crear comunidad. La red se elige por audiencia, formato y objetivo. Si tu cliente no está ahí, puedes bailar muy bonito y te mirarán tres personas: dos son tus primas.','pensar'],
+ 15:['Fecha, público, objetivo, tema, formato, canal, llamada a la acción y métrica. Mezcla contenido educativo, prueba social y ofertas. Tu turno: arma tres publicaciones para una misma semana, y que no sean tres ofertas seguidas.','animar'],
+ 16:['Escríbele a quien aceptó recibirte, según su interés y su etapa. Mide clics y conversiones, y pon fácil la salida. Esconder el botón de cancelar es como cerrar con llave para que no se vaya la visita.','cabeza'],
+ 17:['Catálogo, consultas y seguimiento por mensajería. Respuesta oportuna, información consistente y buen trato. Un «hola, precio» merece respuesta amable, aunque el precio esté en la foto, en letras gigantes, causa.','senalar'],
+ 18:['Un CRM ordena interacciones, consultas y seguimiento. Es la memoria del negocio: evita preguntarle por tercera vez el nombre a la misma persona. Registra solo lo necesario y con base legítima.','senalar'],
+ 19:['Mensajes que salen solos según lo que hizo la persona, como confirmar un registro o recordar un evento. Revisa calidad, permisos y frecuencia. Un robot que saluda «Hola, nombre del cliente» rompe toda la magia.','pensar'],
+ 20:['Catálogo, carrito, pago, entrega y posventa, todo unido. Se mide conversión, ticket promedio y abandono. De poco sirve llenar la tienda de visitas si la caja está al final de un laberinto.','senalar'],
+ 21:['Mide visitas, origen, interacciones y conversiones. Pero primero define qué vale como conversión: ¿un registro, una compra, un clic en contacto? Es ponerse de acuerdo en qué es gol antes de empezar el partido.','pensar'],
+ 22:['Impresiones, clics, visitas útiles, prospectos y ventas. En cada paso se cae gente, y donde más se cae hay una posible fricción. Es un colador: no te enojes con el agua, busca el hueco más grande.','senalar'],
+ 23:['720 entre 24,000, por 100, da 3%: tres clics por cada 100 impresiones. Dice si el anuncio llama la atención, no si vende. Son 97 que siguieron de largo, y no pasa nada, no lo tomes personal.','animar'],
+ 24:['32 compras entre 800 visitas, por 100: 4%. ¿Es bueno o malo? Depende: revisa la calidad del tráfico y la experiencia antes de juzgar. Un número solito es como una foto sin fecha.','animar'],
+ 25:['La inversión es la misma, 600 soles; cambia entre qué la divides. Entre 300 clics, S/ 2 por clic. Entre 30 contactos, S/ 20 por contacto. Y un contacto no siempre llega a cliente: muchos solo venían a mirar.','guino'],
+ 26:['4,800 entre 1,200 da 4 veces. Suena lindo, pero no es rentabilidad: faltan los costos del producto y de la operación. Celebra con agüita primero, el champán espera a la resta.','senalar'],
+ 27:['1,500 entre 25 clientes nuevos son S/ 60 por cada uno. Eso te costó conseguirlos. Revisa qué gastos metiste en la cuenta, porque si olvidas la mitad, el CAC sale flaquito y mentiroso.','senalar'],
+ 28:['Objetivo, KPI, fuente, periodo, responsable y acción. La última palabra es la importante. Si el panel tiene veinte gráficos de colores y nadie decide nada, tienes un árbol de Navidad.','senalar'],
+ 29:['El buscador muestra resultados orgánicos y anuncios; Analytics registra eventos, o sea, acciones. Ahora imagina una web para inscribirse a cursos y sigue a la persona con el dedo: ¿qué momentos valdría la pena medir?','pensar'],
+ 30:['Ficha, reputación, claridad y logística: ahí se juega la confianza. Piensa en la última publicación que te hizo dudar y pregúntate qué le faltaba. Con esa respuesta ya tienes tus tres mejoras encaminadas.','pensar'],
+ 31:['Son inspectores digitales por 45 minutos. Miren propuesta, llamada a la acción, contenido, accesibilidad y confianza. Cinco hallazgos, tres prioridades, y todo con tacto: detrás de esa página hay alguien que se esforzó.','animar'],
+ 32:['Primero el objetivo SMART, luego la persona y su recorrido, y recién ahí los canales. Son dos canales, no doce. El presupuesto es hipotético, así que sean generosos en ideas y tacaños en gastos.','senalar'],
+ 33:['La solución ya está en la diapositiva, así que tapa el último cuadro y hazlo por tu cuenta. Cuatro divisiones: CTR, CPC, CPL y conversión de clic a venta. Si te sale igual, date un aplauso.','animar'],
+ 34:['Antes de dividir, escribe qué va arriba y qué va abajo. En los costos, la inversión siempre arriba. Y en el último no olvides explicar el límite: es la parte que la gente se salta y vale puntos.','senalar']
+ }}
+// fin 13
 };
