@@ -46,4 +46,40 @@ frases:{
  },
  // lo que dice recién después de responder el verdadero o falso
  despues:{25:['Un consejo para el examen: ojo con palabras como «siempre», «solo» y «lo mismo», que a veces traen trampa.','guino']}}
+,
+// sesión 2
+2:{
+ inicio:['¡Buenas, buenas! Hoy seguimos al cliente desde que algo le falta hasta que sale contento, o sale renegando. Te cuento lo esencial.','saludar'],
+ cierre:['¡Buena esa! Ya puedes acompañar al cliente desde la necesidad hasta la satisfacción sin perderte en el camino. Ahora juega en el laboratorio y después mide qué tanto aprendiste con el examen.','celebrar'],
+ d:{
+ 2:['Nadie duerme abrazado a su taladro. El producto es el taladro, la solución es el agujero y la experiencia es ver el cuadro colgado y a tu mamá feliz. Lo que se compra es lo que viene después del producto.','reir'],
+ 3:['Apréndela en orden: necesidad, deseo, demanda, valor y satisfacción. Es ideal para una pregunta de completar. Y es como una serie: si te saltas un capítulo, el final ya no se entiende.','senalar'],
+ 4:['Tres tipos: físicas, como descansar; sociales, como sentirte parte de un grupo; e individuales, como aprender algo por ti. Cuidado con el par que confunde: reconocimiento es social y logro es individual.','pensar'],
+ 5:['Necesitas moverte. Tu prima pide un taxi, tu vecino sueña con su moto y yo voy feliz a pata, que para algo soy alpaca. La misma necesidad, deseos distintos.','guino'],
+ 6:['Tres ingredientes, como un buen ceviche: deseo, capacidad y disposición. Si falta uno, no sale el plato. Quieres la laptop y tienes la plata, pero dices «algún día la compro»: todavía no hay demanda.','senalar'],
+ 7:['Carlos sueña con un internet que vuele, pero su bolsillo va caminando. La necesidad es conectarse a clases, el deseo es la alta velocidad y la demanda es el plan que le sirve y entra en su presupuesto del mes.','reir'],
+ 8:['Cuando alguien diga «el cliente necesita nuestra app», respira y corrige: necesita pagar, transferir o controlar su plata sin renegar. La necesidad estaba ahí antes que la marca. Pregunta siempre qué problema quiere resolver.','cabeza'],
+ 9:['Son cuatro: cultura, entorno social, experiencia y recursos. En Fiestas Patrias, hasta quien nunca baila anda con escarapela y antojo de anticuchos. Eso es la cultura haciendo su chamba.','guino'],
+ 10:['El valor no viene pegado en la etiqueta: el cliente lo arma en su cabeza comparando beneficios y costos. Y compara antes y después de comprar, así que no cantes victoria en la caja.','pensar'],
+ 11:['La B cuesta dos soles más, pero en cinco minutos ya tienes tu café. Si tu descanso dura quince, en la A te atenderían cuando la clase ya empezó. Para ese cliente, pagar un poquito más sale a cuenta, pe.','sorpresa'],
+ 12:['Pregunta en tu casa cuál es el mejor celular y tendrás una respuesta por persona. Uno mira el precio, otro la rapidez y otro la calidad o la confianza. No hay un mejor para todos, y por eso se segmenta.','senalar'],
+ 13:['Es como ir a ver la película que todos recomiendan. Te dio menos de lo que esperabas: insatisfacción. Lo mismo: satisfacción. Mucho más: sorpresa positiva. Siempre se compara lo recibido con lo esperado.','reir'],
+ 14:['Si escribes «llego en cinco minutos» y recién entras a la ducha, tú fabricaste el enojo. Las expectativas nacen de la experiencia, la comunicación, las referencias y la competencia. Si prometes de más, suben, y la satisfacción baja.','cabeza'],
+ 15:['Es una escalera de tres peldaños. Satisfecho: la experiencia cumplió. Leal: vuelve aunque existan otras opciones. Promotor: además te recomienda hasta en el chat familiar. Estar en el primero no asegura llegar al tercero.','senalar'],
+ 16:['Hay cuatro ventanas: encuestas, reseñas y quejas, recompra, y datos de uso. Mirar una sola es como opinar del partido viendo solo el último minuto. Júntalas para entender la historia completa.','pensar'],
+ 17:['Arriba van los satisfechos, abajo todos los que respondieron, y multiplicas por 100. Satisfechos son los que marcan 4 o 5. Y recuerda: el CSAT te dice cuántos están contentos, pero no te dice por qué.','senalar'],
+ 18:['90 entre 120 da 0.75; por 100, sale 75%. ¡Ni sudaste! Para saber qué mejorar faltan las causas: qué les gustó, qué falló y qué cambiarían.','animar'],
+ 19:['Cinco afirmaciones para repasar. Léelas con calma y responde con lo que dice la teoría, no con lo primero que te salte.','animar'],
+ 20:['Elijan un servicio que usen de verdad: el gimnasio, el internet de la casa o la fotocopiadora de la esquina. Llenen el mapa en orden, que cada paso sale del anterior. Y todos opinan, nadie se hace el dormido.','animar'],
+ 21:['¿Se te enfrió la cena mientras elegías qué ver? Ese tiempo y ese esfuerzo de buscar son el costo que Netflix reduce. Usa tu historial y otras señales para recomendarte, y se va ajustando según lo que miras.','guino'],
+ 22:['Haces clic en comprar y empieza la novela: revisas el seguimiento cada diez minutos. Por eso la entrega también es parte de la experiencia. El valor aquí está en la seguridad, la rapidez y el soporte.','reir'],
+ 23:['Lee las quejas como pistas de detective: cada una muestra algo que el cliente esperaba y no llegó. Mira primero qué quería y qué le costó, y después propón tus tres acciones. No vale decir solo «que mejoren».','pensar'],
+ 24:['El precio es apenas una de las cosas que puedes mirar. Compara cuatro variables y ponte en los zapatos de quien trabaja y estudia a la vez: ¿qué le pesa más? Después, sustenta tu elección.','pensar'],
+ 25:['Ve por partes, sin saltarte al final. Primero, qué prometió el hotel. Luego, qué hizo cuando no llegó a tiempo. Y al final, qué mirarías para saber cómo se quedó el huésped.','pensar'],
+ 26:['Elige un negocio donde ya te saluden por tu nombre, así tienes de dónde sacar ejemplos. Recorre los seis puntos y cierra con tres mejoras. «Atender mejor» es muy vago: di qué cambia y para quién.','animar'],
+ 27:['Usa la fórmula: satisfechos arriba, respuestas totales abajo, y por 100. Luego dilo en una frase que entienda hasta tu abuelita. Y que tus dos preguntas busquen el porqué, no otra vez el cuánto.','senalar'],
+ 28:['Imagina que por un día te dan las llaves del banco, del paradero o de la cafetería. Diagnostica, mira qué promete el servicio y diseña tres cambios que se noten. Todo en una página, así que al toque y directo al grano.','animar']
+ },
+ despues:{19:['Truco de pata: cuando una frase suene muy absoluta, busca un solo caso que la rompa. Si lo encuentras, ya sabes qué marcar.','guino']}}
+// fin 2
 };
