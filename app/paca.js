@@ -605,4 +605,45 @@ frases:{
  36:['La solución está al costado, pero primero intenta sin mirar. CTR, CPC, conversión y ROAS: en cada una anota la fórmula antes. Hacer trampa en el solitario no tiene mucha gracia.','senalar']
  }}
 // fin 14
+,
+// sesión 15
+15:{
+ inicio:['¡Bienvenida la curiosidad! Hoy miramos hacia adelante: tendencias, innovación y cómo hacer marketing sin perder la decencia. Te cuento lo esencial.','saludar'],
+ cierre:['¡Mente abierta y manos limpias! Ya sabes leer tendencias, innovar con método y detectar cuentos verdes. Pasa por el laboratorio y cierra con el examen.','celebrar'],
+ d:{
+ 2:['Cambian la tecnología, los hábitos, las expectativas y las reglas. Una tendencia es una dirección que se puede observar; la moda llega, hace ruido y se va. Tus fotos con pantalón fosforescente fueron moda, no te preocupes.','senalar'],
+ 3:['Junta informes, estudios y datos de clientes, y compara fuente, fecha, muestra y lugar. Eso es triangular. Luego separa evidencia, hipótesis y opinión. Una sola fuente es un solo testigo, y a veces ese testigo no vio nada.','pensar'],
+ 4:['Recomendaciones según lo que necesitas y prefieres. El beneficio es la pertinencia; el riesgo, la intrusión y el exceso de datos. Compraste una refri y te persiguen seis meses con anuncios de refris. ¿Para qué quiero dos?','pensar'],
+ 5:['Sirve para borradores, segmentación asistida y atención inicial. Pero verifica exactitud, sesgos, derechos de autor y privacidad. Y nunca inventes testimonios: «Rosa, cliente feliz» tiene que existir de verdad.','cabeza'],
+ 6:['Consultas, catálogo y soporte por mensajes, conectados con inventario, pagos y posventa. Mide respuesta, resolución y satisfacción. Mandar cien mensajes sin resolver nada es como tener un loro muy entusiasta.','senalar'],
+ 7:['El cliente salta de la tienda a la web, al marketplace y a las redes. Los precios, la información y el servicio deben coincidir. Tu mamá ya te lo enseñó: no digas una cosa en la sala y otra en la cocina.','senalar'],
+ 8:['Aportan cercanía y formatos que conectan con su gente. Exige que se identifique la colaboración pagada y que lo afirmado se pueda verificar. Un millón de seguidores que no te escuchan es un estadio con audífonos puestos.','pensar'],
+ 9:['Valor ambiental y social integrado al producto y a todo su ciclo de vida. Prioriza cambios medibles: materiales, energía, transporte y residuos. Y di también hasta dónde llega tu mejora: la honestidad no contamina.','senalar'],
+ 10:['Subtítulos, buen contraste, lenguaje claro y navegación accesible. Se diseña para capacidades y contextos distintos, y salimos ganando todos. ¿O nunca viste un video sin sonido en la última fila de una reunión?','guino'],
+ 11:['Pide datos pertinentes, explica para qué, protégelos y facilita que la gente ejerza sus derechos. La confianza es un activo estratégico, no un trámite. Cuesta años juntarla y se te cae en un descuido, como el celular en el baño.','senalar'],
+ 12:['Una solución nueva o significativamente mejorada: producto, proceso, experiencia, canal o modelo de negocio. Necesita prueba, aprendizaje y crear valor. El paraguas para zapatos es nuevo, sí, pero nadie lo estaba esperando.','senalar'],
+ 13:['Producto: una propuesta nueva. Proceso: entregar o atender mejor. Modelo comercial: suscripción, paquetes o nuevos canales. No siempre se inventa un aparato; a veces se inventa una forma más chévere de cobrar o de llegar.','senalar'],
+ 14:['Incremental mejora lo que ya hay, como un empaque que por fin se abre bien. Radical transforma la oferta o la forma de competir, como pasar de la carta al mensaje instantáneo. Elige según riesgo, recursos, clientes y evidencia.','pensar'],
+ 15:['Empatizar, definir, idear, prototipar y probar. Se empieza por las personas, no por tu idea favorita. Primero escucha a quien tiene la piedra en el zapato y después diseña el zapato, pe.','senalar'],
+ 16:['Pregunta por hechos: «¿cuándo fue la última vez que abandonaste una compra?». Si preguntas «¿te gustaría comer sano?», todos dicen que sí con la boca llena de papitas. Entrevista, observa y busca fricciones.','pensar'],
+ 17:['Usuario, más necesidad, más barrera. Y sin mencionar la solución. Si escribes «necesitan una app», ya te adelantaste tres capítulos. El problema bien definido es medio camino andado.','senalar'],
+ 18:['Primero lluvia de ideas y cero juicios, ni caritas. Después evalúas impacto, esfuerzo, factibilidad y riesgos con una matriz transparente. La idea loca de las tres de la tarde a veces trae escondida la buena.','animar'],
+ 19:['Haz algo simple: un boceto, una página o un guion de servicio. Define hipótesis, indicador y criterio de éxito antes de probar. Si mueves el arco después de patear, siempre metes gol y nunca aprendes.','senalar'],
+ 20:['Lo mínimo que ya da valor y te deja aprender: construir, medir y aprender. Para probar si te sale un negocio de jugos, basta una mesita, no una fábrica. Mínimo no quiere decir inseguro ni engañoso.','guino'],
+ 21:['Hay obligaciones éticas, legales, sociales y ambientales. Afirmaciones honestas, respeto al consumidor y competencia leal. Y piensa en los grupos vulnerables. Buena regla: si te daría vergüenza explicarlo en tu casa, no lo publiques.','senalar'],
+ 22:['Nada de publicidad engañosa, manipulación ni promesas sin base. Que se distinga qué es información, qué es publicidad y qué es testimonio patrocinado. «Últimas dos unidades» desde hace tres años ya es patrimonio histórico.','cabeza'],
+ 23:['Le puso una hojita verde al empaque y ya se cree ecológico. ¡Asu mare, qué fresco! ¿Y la prueba? Desconfía de términos vagos, sin métricas o con sellos dudosos, y pide alcance, línea base, metodología y fuente independiente.','sorpresa'],
+ 24:['Reducir desperdicios y facilitar reparar, reutilizar o reciclar. En tu casa ya había economía circular: la lata de galletas con los hilos de coser. Informa, pero sin echarle toda la carga al consumidor, y mide.','senalar'],
+ 25:['Evita estereotipos y exclusiones sin justificación. Revisa imágenes, lenguaje y accesibilidad. La pregunta de oro es: ¿quién se queda fuera de lo que diseñé? Si nadie en la mesa lo sabe, falta gente en la mesa.','pensar'],
+ 26:['Grábate el número: Ley N.º 29733, protección de datos personales. Consentimiento, finalidad y seguridad. Y revisa siempre la norma vigente, que las leyes también se actualizan, sin mandarte notificación.','senalar'],
+ 27:['Impacto 50%, viabilidad 30% y ética 20%. A llega a 3.90 y B a 3.70. B tenía el impacto más alto, pero le fallaron la viabilidad y la ética. Se elige A, provisionalmente.','animar'],
+ 28:['28 entre 80, por 100, da 35% de adopción. La usaron, pero eso no dice si les gustó. Yo también probé el jugo de apio una vez. Completa con retención y entrevistas.','senalar'],
+ 29:['Bajaron de 500 a 340 envases: 160 menos. Entre 500, por 100, es 32% de reducción. Antes de aplaudir, mira si vendieron lo mismo: también se usan menos envases cuando no viene nadie.','senalar'],
+ 30:['Entran 5,000 más, se gastan 3,800 más y quedan 1,200. Entre 5,000 da 24% de margen. No olvides la inversión inicial ni lo que pasa a largo plazo, que esas dos siempre se hacen las distraídas.','animar'],
+ 31:['Un sector peruano y tres tendencias. Por cada una: evidencia, oportunidad, riesgo y plazo. Un radar sirve para distinguir un avión de una paloma, así que no pongan todo como urgente.','pensar'],
+ 32:['Un problema, tres soluciones, una matriz y un prototipo sencillo. Escriban el criterio de éxito antes de probar. Y si la prueba sale mal, felicidades: aprendieron barato y a tiempo.','animar'],
+ 33:['Tienen al frente la frase «cero impacto». Léanla como detectives: ¿qué afirma?, ¿cómo se probaría?, ¿qué pedirían ver? Luego reescríbanla para que sea honesta y siga sonando bien. Se puede, causa.','pensar'],
+ 34:['Tres cálculos con primos conocidos: adopción, variación y matriz ponderada. En la variación, divide siempre entre el valor inicial. Y en la matriz, cada nota con su peso, sin intercambiar parejas.','senalar']
+ }}
+// fin 15
 };
