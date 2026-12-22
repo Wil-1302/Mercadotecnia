@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Muestras de voz</title>
+<style>body{font:18px/1.5 system-ui;max-width:640px;margin:32px auto;padding:0 16px}h2{margin:28px 0 8px;font-size:20px}label{display:block;margin:10px 0}audio{width:100%;display:block;margin-top:4px}</style>
+<h1>Elige la voz de Paca</h1><p>El mismo párrafo en las seis muestras.</p>
+<h2>Camila (Perú)</h2><label>1. Natural<audio controls src="camila-natural.mp3"></audio></label><label>2. Cálida: 4% más lenta, tono +6 Hz<audio controls src="camila-calida.mp3"></audio></label>
+<h2>Alex (Perú)</h2><label>3. Natural<audio controls src="alex-natural.mp3"></audio></label><label>4. Cálida: 4% más lenta, tono +4 Hz<audio controls src="alex-calida.mp3"></audio></label>
+<h2>Dalia (México)</h2><label>5. Natural<audio controls src="dalia-natural.mp3"></audio></label><label>6. Cálida: 4% más lenta, tono +4 Hz<audio controls src="dalia-calida.mp3"></audio></label>
+<script>document.addEventListener('play',e=>document.querySelectorAll('audio').forEach(a=>a!==e.target&&a.pause()),true)</script></html>
