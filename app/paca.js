@@ -82,4 +82,48 @@ frases:{
  },
  despues:{19:['Truco de pata: cuando una frase suene muy absoluta, busca un solo caso que la rompa. Si lo encuentras, ya sabes qué marcar.','guino']}}
 // fin 2
+,
+// sesión 3
+3:{
+ inicio:['¡Qué tal, causa! Hoy toca ordenar la casa: el proceso de marketing tiene cuatro etapas, y cada una responde una pregunta. Te cuento lo esencial.','saludar'],
+ cierre:['¡Lo lograste! Analizo, elijo, implemento y controlo: ya tienes la rueda completa. Date una vuelta por el laboratorio, practica los cálculos y rinde el examen con confianza.','celebrar'],
+ d:{
+ 2:['Es como planear un viaje a la playa: dónde estoy, a dónde voy, quién lleva qué, y al volver, si valió la pena. Análisis, estrategia, implementación y control. Apréndete la pregunta y te saldrá sola la etapa.','senalar'],
+ 3:['No es una línea, es una rueda. Lo que descubres en el control vuelve al análisis, y arrancas otra vez, pero sabiendo más. Como tu segundo intento de hacer panqueques: el primero se quemó, pero enseñó.','reir'],
+ 4:['Mira afuera y mira adentro. Afuera están los clientes, el mercado, la competencia y el entorno. Adentro, tus recursos, capacidades, ventas, marca y canales. Buscas problemas, oportunidades y también tus límites.','pensar'],
+ 5:['Cuatro puertas que tocar: cliente, competencia, empresa y entorno. Y se toca preguntando, no adivinando. Quien analiza sin preguntar es como quien opina de una pelea sin haber estado ahí.','senalar'],
+ 6:['Truco para no enredarte: fortalezas y debilidades viven en tu casa, son internas. Oportunidades y amenazas están en la calle, son externas. Pregúntate: ¿esto depende de mí? Si la respuesta es sí, es interno.','guino'],
+ 7:['La cola del mediodía es debilidad, porque la cafetería la puede arreglar. La cadena nueva con delivery es amenaza, porque llegó sin pedirle permiso. La ubicación es fortaleza y los pedidos digitales, oportunidad.','pensar'],
+ 8:['«Bajaron 12%» es como decir «me duele»: falta saber dónde. El hallazgo explica que cayeron los estudiantes de la noche por el horario corto. Y recién con eso puedes decidir si amplías la atención.','sorpresa'],
+ 9:['Mira el orden del caso: evaluar el proceso, analizar datos, rediseñar, implementar y administrar. Primero se entiende y después se cambia. Mover los muebles a oscuras termina en golpe en el dedito.','senalar'],
+ 10:['Si tu «estrategia» es una lista de publicaciones y descuentos, lo que tienes son tareas. La estrategia decide objetivos, mercado objetivo, propuesta de valor y cómo vas a competir.','cabeza'],
+ 11:['«Vender más» es como decir «este lunes empiezo la dieta»: bonito, pero nadie sabe cuánto ni hasta cuándo. El bueno dice 15%, segmento universitario y 4 meses. Así orienta las acciones y se puede medir.','reir'],
+ 12:['Cinco letras: específico, medible, alcanzable, relevante y temporal. Las siglas vienen del inglés, por eso la A es de achievable y la T de time-bound. En el examen, escríbelas en español y en orden.','senalar'],
+ 13:['Hazle el chequeo: 120 clientes, eso se mide; del segmento universitario, eso es específico; en 3 meses, eso es temporal. Y además dice cómo seguirlo: nuevos clientes por semana y costo de captación.','animar'],
+ 14:['Cuatro verbos en fila. Segmentar divide el mercado, seleccionar elige a quién servir, posicionar define cómo quieres que te vean y proponer valor explica por qué elegirte. Si cambias el orden, se arma el enredo.','senalar'],
+ 15:['Todo encaja como rompecabezas: descansos cortos, poco tiempo para esperar, y un café listo antes de llegar. La diferencia está en el pedido anticipado y el recojo rápido. Para quien vive apurado, eso es gloria.','guino'],
+ 16:['La estrategia es el rumbo y la táctica es el paso concreto. «Quiero que vuelvan a comprar» es estrategia; la tarjetita que te regala el décimo café es táctica. Si lo puedes hacer mañana mismo, suele ser táctica.','pensar'],
+ 17:['Aquí se acaba el floro y empieza la chamba. Cinco preguntas: qué, quién, cuándo, con qué recursos y cuánto cuesta. Si alguna queda en blanco, tu plan todavía está cojeando.','senalar'],
+ 18:['Un plan de acción completo tiene acción, responsable, plazo, recursos y meta. Aquí la meta es 50 pedidos por semana en un piloto de 4 semanas. Piloto es probar en chiquito antes de lanzarte a lo grande.','animar'],
+ 19:['«El equipo lo hará pronto» es el primo hermano de «ahorita vengo». Lo que no tiene responsable ni plazo difícilmente se hace. Pon actividad, responsable, fecha, recurso y entregable.','cabeza'],
+ 20:['Fíjate cómo baja la escalera: la estrategia es reducir la espera; las acciones son menú corto en hora punta, pedido anticipado y fila de recojo; hay responsables, y cada semana se mide el tiempo de entrega.','senalar'],
+ 21:['Objetivo, KPI, resultado, comparación y corrección. Lo importante es el último paso: medir y no corregir es como subirte a la balanza, asustarte y seguir con el postre.','senalar'],
+ 22:['Prueba rápida: si ese dato cambia, ¿tomarías otra decisión? Si no, es un dato y nada más. El KPI está amarrado a un objetivo: ventas, conversión, recompra, CAC, ticket promedio o satisfacción.','pensar'],
+ 23:['2,400 entre 160 da S/ 15 por compra. La meta era 18, así que faltan 3 soles en cada ticket. ¿Ideas? Combos, venta cruzada o revisar la mezcla de productos. El clásico «¿le agrego una gaseosita?» sirve justo para eso.','animar'],
+ 24:['Compras arriba, visitantes abajo, y por 100. 75 entre 500 da 15%: de cada 100 que entran, 15 compran. Si volteas la fracción te sale una locura, así que mira siempre si el resultado tiene sentido.','senalar'],
+ 25:['Brecha es resultado menos meta: 80 menos 120 da −40. Antes de echarle más plata, pregunta qué falló: el segmento, el mensaje, el canal, la oferta o la ejecución. Si la olla tiene hueco, no sirve echarle más agua.','pensar'],
+ 26:['Llegas feliz a pagar y, ¡pum!, aparece un envío que nadie te contó. Por eso abandonan. La solución fue mostrar el envío antes y simplificar el pago, y seguir cada semana la conversión y el abandono.','cabeza'],
+ 27:['Son detectives del pan. Antes de proponer, pidan cuatro datos que ayuden a entender la tarde. Luego armen el FODA separando lo interno de lo externo, y cierren con dos hallazgos que expliquen, no que solo describan.','animar'],
+ 28:['Vuelvan a sus hallazgos, porque de ahí sale todo. Un objetivo SMART, un segmento con su propuesta de valor, una estrategia y tres tácticas. Si una decisión no responde a ningún hallazgo, se va del plan.','senalar'],
+ 29:['Ahora pónganle nombre y fecha a cada cosa. Tres acciones, sus recursos, tres indicadores y un plan B por si la meta no sale. Tener plan B no trae mala suerte, trae buena nota.','animar'],
+ 30:['Tres días flojos y el resto normal: ahí hay una historia. Primero haz preguntas que ayuden a entenderla, luego escribe un objetivo que se pueda medir y recién al final propón tus dos estrategias.','pensar'],
+ 31:['Primero la conversión: ventas entre visitas, por 100. Después la brecha: resultado menos meta. Pon el signo con cuidado, que un menos olvidado te baja puntos. Y tus correcciones deben atacar una causa.','senalar'],
+ 32:['Pregúntate qué quiere lograr el objetivo y si cada indicador lo mide de verdad. Luego propón tres que sí estén conectados y explica por qué. Pon el objetivo a un lado, los indicadores al otro, y traza la línea.','pensar'],
+ 33:['Cuatro preguntas y te llevas la sesión en el bolsillo: dónde estamos, a dónde vamos y cómo, qué haremos, y si funcionó y qué mejoramos. Dilas en voz alta una vez, aunque te miren raro en la biblioteca.','guino'],
+ 34:['Cinco afirmaciones más. Antes de marcar, piensa qué hace cada una de las cuatro etapas.','animar'],
+ 35:['Aquí vale tu opinión, pero con sustento. Piensa en un negocio que conozcas y en qué momento se le cae el plan: al analizar, al decidir, al ejecutar o al controlar. Da tu razón y un ejemplo.','pensar'],
+ 36:['Junta todo lo de hoy en una o dos páginas: diagnóstico, objetivo SMART, estrategia, tres acciones y tres KPI. Elige un negocio cercano, así puedes ir, mirar y preguntar. Investigar comiendo un keke también cuenta.','animar']
+ },
+ despues:{34:['Para el examen, acuérdate de dos ideas de hoy: el proceso da vueltas, y un dato solo sube a KPI cuando se conecta con un objetivo.','guino']}}
+// fin 3
 };
