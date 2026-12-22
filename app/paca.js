@@ -435,4 +435,48 @@ frases:{
  32:['Pon la promesa a la izquierda, el horario real a la derecha, y compáralos. Después arregla las dos cosas que te piden: el mensaje y la operación. Que lo que se dice y lo que se hace vayan de la mano.','pensar']
  }}
 // fin 10
+,
+// sesión 11
+11:{
+ inicio:['¡Hola, hola! Hoy abrimos la mezcla de marketing con sus dos primeras P: producto y precio. Trae la calculadora, que no muerde. Te cuento lo esencial.','saludar'],
+ cierre:['¡Los números ya te respetan! Producto con capas y precio con sustento, ya los tienes. Practica el equilibrio en el laboratorio hasta que te salga solito, y al examen.','celebrar'],
+ d:{
+ 2:['Producto es la solución que recibes; precio, lo que entregas y cómo percibes el valor. Plaza y promoción se quedan en la sala de espera, que les toca en la próxima sesión.','senalar'],
+ 3:['Un traje elegantísimo con ojotas llama la atención, pero no por lo que uno quería. Con las 4P pasa igual: todo debe combinar. Ahora piensa cómo empuja el posicionamiento al producto y al precio.','pensar'],
+ 4:['Bien, servicio o experiencia que satisface una necesidad o deseo. El zapato se toca; la asesoría no, pero también es producto. Así que ese concierto que te dejó sin voz también cuenta.','senalar'],
+ 5:['De adentro hacia afuera: beneficio central, lo que de verdad buscas; producto real, lo que tiene; y aumentado, lo que se agrega, como garantía o entrega. Imagina una cebolla, pero que no te haga llorar.','senalar'],
+ 6:['Trabajar y estudiar confiable es el centro. Procesador, batería y diseño, el producto real. Garantía, soporte y configuración, lo aumentado. Lo aumentado se aprecia de verdad el día que la pantalla se pone azul.','guino'],
+ 7:['Pan: conveniencia, lo compras sin pensarlo. Laptop: comparación. Si solo aceptas esa marca y punto: especialidad. Y no buscados, como un seguro funerario: nadie se levanta el sábado diciendo «hoy me antojo de uno».','senalar'],
+ 8:['Materiales entran al proceso, capital son los equipos y las instalaciones, y servicios es lo que ayuda a operar, como mantenimiento o consultoría. En la panadería: la harina, el horno y quien viene a salvar el horno.','senalar'],
+ 9:['Calidad es cumplir lo que se espera; características son funciones que resuelven algo; diseño es que se use bien. ¿Has empujado una puerta que decía «jale»? A veces la culpa no es tuya, es del diseño.','pensar'],
+ 10:['La marca identifica y deja asociaciones en la mente. Puedes diferenciarte por desempeño, conveniencia, servicio, innovación o confianza. Dos cafeterías: una para salir volando y otra para quedarte a vivir con un solo capuchino.','senalar'],
+ 11:['El empaque protege, informa, facilita el uso y comunica. Debe leerse, ser seguro y cumplir las normas. Y si dice algo ambiental, que lo pruebe. Bonus si se abre sin tijera, cuchillo y tres intentos.','cabeza'],
+ 12:['Intangible, variable, simultáneo y perecible. El asiento vacío del cine no se guarda en la refri para mañana: esa función ya se perdió. Y tu corte de hoy depende de quién te toque y de cómo durmió.','sorpresa'],
+ 13:['Amplitud: cuántas líneas tienes. Profundidad: cuántas variantes hay en cada una. Consistencia: qué tanto se relacionan. Un clóset con polos, casacas y zapatos es amplio; con veinte polos negros, es profundo.','senalar'],
+ 14:['Tres líneas: panes, pasteles y bebidas. Las variantes son 4 más 3 más 2, o sea 9 referencias. 9 entre 3 líneas da 3 de profundidad promedio. Y a mí ya me dio hambre calculando.','animar'],
+ 15:['Como la vida: nace, crece, madura y declina. En introducción pocos lo conocen, en crecimiento aparecen competidores, en madurez la demanda se estabiliza y en declive bajan las ventas. ¿Te acuerdas del reproductor de DVD? Un minuto de silencio.','senalar'],
+ 16:['A cada etapa, su verbo: educar, ampliar, diferenciar y, al final, reformular, buscar nichos o retirar. No le hables a un producto recién nacido como si ya fuera famoso: primero preséntalo.','guino'],
+ 17:['Explorar, validar, prototipar y lanzar. Validar va antes de fabricar mil. En más de una casa hay una caja de llaveros sin vender que todos fingen no ver, tranqui.','senalar'],
+ 18:['Se observa que ofrece dispositivos y servicios integrados. Compatibilidad, diseño y soporte pueden influir en el valor percibido. Lo que no podemos saber es su margen interno ni por qué compra cada persona. Eso no se adivina.','pensar'],
+ 19:['El mismo cacao puede salir en costal o en tableta con marca propia. Atributos, presentación, origen verificable y canales: ahí se decide. Piensa en tu paladar y en tu conciencia: ¿qué te haría elegir la tableta?','pensar'],
+ 20:['Precio es la cantidad de dinero que se entrega. Para el cliente, el sacrificio completo incluye tiempo, riesgo y esfuerzo. Para la empresa es ingreso y también una señal. Un reloj «de lujo» a diez soles manda su propio mensaje.','senalar'],
+ 21:['Cuatro objetivos: supervivencia, rentabilidad, participación y posicionamiento. Primero decide qué buscas y después pones el número. Al revés es como disparar la flecha y luego dibujar el blanco alrededor.','senalar'],
+ 22:['Internos: costos, objetivos, capacidad, portafolio y estrategia. Externos: demanda, competidores, poder adquisitivo y regulación. Y encima de todos, la ética: transparencia y cumplir la norma, aunque nadie esté mirando.','senalar'],
+ 23:['El alquiler es fijo: llega puntual cada mes, vendas o no, como recibo de luz. Los empaques son variables: más unidades, más gasto. Costo total es fijo, más variable unitario por cantidad.','reir'],
+ 24:['1,200 fijos más 2,400 variables son 3,600. Entre 300 unidades, S/ 12 cada una. Los fijos se reparten como taxi entre amigos: mientras más suben, menos pone cada uno.','animar'],
+ 25:['Tomas el costo y le agregas el recargo: 40 por 1.30 da S/ 52. Sencillo. Pero un 30% sobre el costo no es un margen de 30% sobre la venta. En la siguiente verás por qué.','senalar'],
+ 26:['La ganancia es la misma, 30 soles. Entre el costo, 70, da 42.86% y se llama markup. Entre el precio, 100, da 30% y se llama margen. Misma pizza, cortada con distinto cuchillo.','sorpresa'],
+ 27:['Aquí se parte de lo que el cliente percibe y está dispuesto a pagar. Un vaso de agua no vale igual en tu cocina que en medio del desierto. El valor debe poder demostrarse y el precio, sostenerse.','pensar'],
+ 28:['Mira ofertas parecidas en calidad, servicio y canal, y decide si vas por encima, igual o por debajo. Pero copiar el precio del vecino sin saber sus costos es copiarle el examen a quien tampoco estudió.','cabeza'],
+ 29:['Penetración: entras con precio bajo para que te adopten, si es viable. Descremado: entras alto, para quienes pagan por tenerlo primero. Son los que hacen fila de madrugada por algo que en unos meses costará menos.','senalar'],
+ 30:['S/ 9.90 se siente en nueve y pico, aunque tu bolsillo sepa que son diez. Prueba si funciona con evidencia. Y con promociones, condiciones claras: subir el precio el lunes para «rebajarlo» el viernes es engaño.','guino'],
+ 31:['Unidades de equilibrio: costos fijos entre precio menos costo variable. Es el punto donde cubres los costos considerados. Como sacar la cabeza del agua: todavía no nadas, pero ya respiras.','senalar'],
+ 32:['Cada unidad deja 35 menos 20, o sea 15 soles. Los fijos son 3,000. Entre 15, salen 200 unidades. Cada venta va poniendo su ladrillito de 15 hasta tapar el hueco completo.','animar'],
+ 33:['Ingresos, 7,500. Menos variables, 4,200, deja 3,300 de contribución. Menos 2,200 fijos, quedan S/ 1,100. Ve bajando escalón por escalón; quien salta de frente al final se tropieza con un signo.','senalar'],
+ 34:['Cada café deja 6 soles: precio de 10 menos 4 de costo variable. 1,800 entre 6 son 300 al mes. Unos 10 por día; en semana de parciales, eso se lo toma una sola mesa.','animar'],
+ 35:['Elijan una necesidad real y dibujen el producto por capas: beneficio central, producto real y aumentado. El boceto puede salir feo. Los primeros dibujos de casi todo parecían papa con patas.','animar'],
+ 36:['Traigan el producto del taller 1 y sus costos. Calculen precio con markup, margen y equilibrio, y luego muevan un costo a ver qué pasa. Si todo se derrumba por un sol, mejor saberlo hoy.','senalar'],
+ 37:['Dos estrategias para el mismo mercado meta y un comité que pregunta. Compárenlas con los mismos criterios para que la pelea sea justa: coherencia, costos, valor, riesgos y evidencia.','pensar']
+ }}
+// fin 11
 };
