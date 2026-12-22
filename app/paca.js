@@ -126,4 +126,49 @@ frases:{
  },
  despues:{34:['Para el examen, acuérdate de dos ideas de hoy: el proceso da vueltas, y un dato solo sube a KPI cuando se conecta con un objetivo.','guino']}}
 // fin 3
+,
+// sesión 4
+4:{
+ inicio:['¡Hola, hola! Hoy armamos un plan de marketing de principio a fin, paso por paso y sin marearnos. Te cuento lo esencial.','saludar'],
+ cierre:['¡Asu mare, armaste un plan completo! Ya sabes que se empieza por el valor y no por el afiche. Practica en el laboratorio y anda por esa buena nota en el examen.','celebrar'],
+ d:{
+ 2:['Es decidir antes de moverse: objetivos, mercados, propuesta de valor, acciones, recursos y métricas. El plan es un puente que une el diagnóstico con las decisiones, la ejecución y el control. Sin puente, te mojas los zapatos.','senalar'],
+ 3:['Cuatro verbos: enfoca, coordina, anticipa y mide. Es la lista del mercado: con ella compras lo que hacía falta; sin ella, regresas con tres piñas y sin los huevos.','senalar'],
+ 4:['La organización dice «quiero crecer» y se queda mirando el horizonte. Marketing lo aterriza: con qué clientes, en qué mercado y con qué valor. Aquí lo tradujo en captar y retener un segmento rentable.','pensar'],
+ 5:['De lo más general a lo más concreto. Estratégico: hacia dónde vamos a largo plazo. Táctico: programas de mediano plazo. Operativo: quién hace qué, cuándo y con cuánta plata.','senalar'],
+ 6:['Es el esqueleto del plan: diagnóstico, objetivos, mercado meta con su propuesta de valor, estrategias y acciones, y al final presupuesto, KPI y control. Lo que viene es ponerle carnecita a cada hueso.','guino'],
+ 7:['La pregunta es dónde estamos. Miras cliente, competencia, empresa y entorno, con FODA, ventas, entrevistas, reseñas y tendencias. Es como ir al médico: primero te revisan, después te recetan.','pensar'],
+ 8:['El dato es que las ventas cayeron 10%. El hallazgo es que la gente se va porque espera más de 12 minutos. La oportunidad, quitar fricción y atender más rápido. El dato avisa y el hallazgo explica.','sorpresa'],
+ 9:['Son resultados concretos para un periodo, y deben llevarse bien con el diagnóstico y con lo que busca la organización. Si la empresa quiere fidelizar y tú solo persigues clientes nuevos, cada uno rema para su lado.','senalar'],
+ 10:['Otra vez las cinco letras: específico, medible, alcanzable, relevante y temporal. Si te piden revisar un objetivo, pásale las cinco como lista de equipaje: la que falte, la agregas.','animar'],
+ 11:['«Mejorar las ventas» suena a deseo de Año Nuevo. El SMART dice 15%, en hora punta y en 3 meses. Y su KPI va de la mano: ventas por franja horaria.','guino'],
+ 12:['Es el grupo al que decides servir primero, porque hay necesidad, es atractivo y tienes con qué atenderlo. Querer servir a todos igual es como hacer un solo talle de zapatos: a casi todos les aprieta.','reir'],
+ 13:['Negocio: cafetería universitaria. Segmento: estudiantes con descansos de 15 a 20 minutos. Necesidad clave: rapidez, pero sin que se dispare el precio ni baje la calidad. Tan claro que casi puedes verles la cara de apuro.','senalar'],
+ 14:['Hay dos caminos: subir los beneficios que importan o bajar los costos percibidos. Y costo también es tiempo, esfuerzo y riesgo. Que te lo lleven a tu puerta un domingo de lluvia vale oro, aunque el precio sea el mismo.','pensar'],
+ 15:['Es una promesa clara que responde cuatro cosas: para quién, qué problema resuelve, qué beneficio entrega y por qué elegirnos. Si tu promesa le queda bien a cualquier negocio, todavía no dice nada.','senalar'],
+ 16:['Apréndete la plantilla: para tal segmento, que necesita tal cosa, ofrecemos tal solución, a diferencia de tal alternativa. Rellenas los espacios y ya tienes un borrador. Es la causa a la limeña de las fórmulas: por capas.','animar'],
+ 17:['Mira cómo encaja con la plantilla: estudiantes con poco tiempo, filas largas, café y snack listos antes de volver a clases, y la diferencia es el pedido anticipado con recojo rápido. Corta, clara y sin floro.','guino'],
+ 18:['Tiene que convenir a los dos lados. El cliente recibe beneficios que justifican lo que da; la empresa gana ventas, margen, relación y aprendizaje. Si solo gana uno, esa amistad no llega a fin de mes.','pensar'],
+ 19:['Apple une equipos, programas y servicios para que todo se sienta conectado. Ahora te toca pensar: cuando las cosas ya vienen combinadas, ¿qué te ahorras tú? Recuerda que no todo costo sale de la billetera.','pensar'],
+ 20:['El valor no está solo en la caja que recibes. Está en encontrar, pagar, seguir el envío y que llegue bien. Un tramo malo malogra el paseo completo, así que se diseña todo el recorrido.','senalar'],
+ 21:['Son decisiones generales: penetrar, fidelizar, diferenciar, digitalizar o mejorar la experiencia. La regla de oro es que la estrategia responda al diagnóstico y al mercado meta, no a la moda de la semana.','senalar'],
+ 22:['Una estrategia y tres acciones que la empujan: pedido anticipado, programa de fidelización y recordatorios personalizados. La estrategia es querer estar en forma; las acciones son levantarte a las seis, aunque duela.','guino'],
+ 23:['Las 4P: producto, precio, plaza y promoción. Qué ofrecemos, qué sacrificio monetario pedimos, cómo facilitamos el acceso y cómo lo comunicamos. Son cuatro patas de una mesa: si una queda corta, todo se tambalea.','senalar'],
+ 24:['Mira cómo conversan entre ellas: combo rápido, S/ 10 sin sorpresas, pedido por WhatsApp con recojo, y un mensaje que promete tenerlo listo antes de tu siguiente clase. Las cuatro empujan la misma idea: rapidez.','animar'],
+ 25:['Es calcular cuánta plata pide el plan: publicidad, tecnología, promociones, materiales y personal. Una estrategia sin recursos es una promesa de campaña: suena linda y se queda ahí.','cabeza'],
+ 26:['600 de publicidad, 200 de material y 500 de promociones: 1,300 soles. Suma siempre todo, que los gastos chiquitos son como hormigas: ni las ves, causa, hasta que se llevaron el pan.','reir'],
+ 27:['El objetivo es subir 15%, el KPI son las ventas en hora punta y la meta intermedia es 5% mensual. Partir la meta en pedazos te avisa temprano si vas mal, y todavía puedes corregir.','senalar'],
+ 28:['Este caso resume la sesión: la fila larga, el 15% en 3 meses, rapidez con precio accesible, tres acciones y tres KPI. Cuéntaselo a alguien de memoria. Si te sale de corrido, ya dominas el tema.','animar'],
+ 29:['Vuelve a tu plan y responde con una frase, sin rodeos: ¿qué gana el cliente? Un buen plan no arranca con una acción, arranca decidiendo qué valor crear y para quién.','pensar'],
+ 30:['Test rápido de cinco. Piensa en el plan completo antes de marcar cada una.','animar'],
+ 31:['Aquí la chamba es mirar con los ojos bien abiertos: qué busca el cliente, qué hace la competencia, qué hace bien la librería y dónde tropieza. Y que los tres hallazgos sean accionables, o sea, que al leerlos ya sepas por dónde empezar.','pensar'],
+ 32:['Escojan un solo segmento, aunque duela dejar a los demás. Definan su necesidad más urgente, escriban la propuesta y pásenle el filtro: ¿es relevante, diferente y viable? Si falla una, se vuelve a la cocina.','senalar'],
+ 33:['Mini plan, pero completo: un objetivo SMART, una estrategia central, cuatro acciones, presupuesto básico y tres KPI. Revisen que las cuatro acciones empujen hacia el mismo lado, como para sacar un carro del barro.','animar'],
+ 34:['Buena calidad y pocos matriculados: ahí hay un misterio por resolver. Empieza por el diagnóstico, sigue con un objetivo que tenga número y plazo, elige el segmento y recién escribe la propuesta de valor.','pensar'],
+ 35:['Para hallar la meta, toma las ventas actuales y súmales su crecimiento. Ojo: el 12% es sobre los 20,000 de hoy. Después, tres acciones que de verdad ayuden a llegar ahí en cuatro meses.','senalar'],
+ 36:['Aquí está prohibido decir «bajo el precio». Repasa los dos caminos para crear valor y busca qué otra cosa haría que el cliente diga «esto sí lo vale». Rebajar siempre es comerse la semilla de la próxima cosecha.','pensar'],
+ 37:['Dos páginas y una exposición breve. Usa los pasos en orden: diagnóstico, objetivo, segmento, valor, cuatro acciones, presupuesto y tres KPI. Elige un negocio real, que los inventados siempre salen perfectos y sospechosos.','animar']
+ },
+ despues:{30:['Para llevar: el plan parte del cliente, y el control lo alimenta de nuevo. Con esas dos ideas resuelves varias preguntas.','guino']}}
+// fin 4
 };
