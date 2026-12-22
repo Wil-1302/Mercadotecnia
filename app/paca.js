@@ -479,4 +479,46 @@ frases:{
  37:['Dos estrategias para el mismo mercado meta y un comité que pregunta. Compárenlas con los mismos criterios para que la pelea sea justa: coherencia, costos, valor, riesgos y evidencia.','pensar']
  }}
 // fin 11
+,
+// sesión 12
+12:{
+ inicio:['¡Aquí estamos de nuevo! Faltaban dos P y hoy les toca: plaza, para llegar, y promoción, para contarlo. Te cuento lo esencial.','saludar'],
+ cierre:['¡Ya tienes las 4P completas! Sabes llegar al cliente y contárselo con honestidad. Calcula CTR y ROAS en el laboratorio y suelta lo aprendido en el examen.','celebrar'],
+ d:{
+ 2:['Producto es la solución y precio, el sacrificio monetario. Ahora se suman plaza, que es disponibilidad y acceso, y promoción, que es comunicar y relacionarse. El mejor postre del mundo no sirve si nadie sabe dónde queda.','senalar'],
+ 3:['Plaza no es la plaza de Armas, tranqui. Es hacer llegar la oferta en el lugar, momento y condiciones adecuadas: canales, cobertura, inventario, logística, experiencia y comercio digital.','senalar'],
+ 4:['Es la cadena que acerca el producto: fabricante, distribuidor, minorista y consumidor. Como el chisme familiar: sale de una tía, pasa por dos primos y llega a ti. Ojalá el producto llegue menos cambiado.','senalar'],
+ 5:['La panadería recibe pedidos por WhatsApp y reparte con su gente. Más control, pero también más carga: amasas, contestas, cobras y pedaleas. Sin intermediario comercial, todo depende de ti.','pensar'],
+ 6:['Entran mayoristas, minoristas, agentes o plataformas. Llegas a mucha más gente, pero otro decide si tu producto va a la altura de los ojos o abajito, junto al trapeador.','senalar'],
+ 7:['Directo: control de datos, experiencia y margen comercial, pero necesitas capacidad para vender. Indirecto: acceso a puntos de venta, con comisiones, condiciones y dependencia. Vivir solo o con roomies: cada uno tiene su precio.','pensar'],
+ 8:['Intensiva: en todos lados, como la gaseosa. Selectiva: en puntos elegidos, como los electrodomésticos. Exclusiva: en poquísimos, como un auto de lujo. Si ves uno junto a los chicles, algo salió mal.','senalar'],
+ 9:['45 entre 60, por 100, da 75% de cobertura. Quedan 15 tiendas fuera. Antes de salir corriendo a tocarles la puerta, piensa qué necesitas saber de ellas y cuánto podrían vender.','animar'],
+ 10:['Juntan oferta, almacenan, transportan, financian y atienden. Reducen fricciones y cobran por eso. Imagina ir a Chanchamayo cada vez que quieres una naranja: ahí se entiende al intermediario. Pero debe aportar valor.','guino'],
+ 11:['Inventario, preparación, despacho, entrega y devoluciones. La última milla es el tramo final hasta el cliente, donde el repartidor llama y tú dices «la puerta verde, frente al perro». Se mide puntualidad, costo, quiebres y devoluciones.','senalar'],
+ 12:['184 entre 200, por 100, da 92% a tiempo. Muy buena nota, pero lo jugoso está en el 8% restante: 16 pedidos que llegaron tarde. Pregunta por qué, que ahí se esconde la mejora.','animar'],
+ 13:['Tienda, web, redes, aplicaciones y atención conectadas, con información sincronizada. Consultas el stock en línea y recoges en tienda. Si la web dice «hay» y la tienda dice «¿cuál web?», eso no es omnicanal, pe.','senalar'],
+ 14:['Junta vendedores, búsqueda, pagos y logística, y así amplía el alcance de cada vendedor. Debatan cómo lo logra. Y si alguien suelta una cifra, la pregunta mágica es: ¿de dónde salió?','pensar'],
+ 15:['La matriz ponderada vuelve, como canción pegajosa. Canal propio, 3.85; retail aliado, 3.60. Va ganando el propio, pero la preferencia es provisional: depende de las notas y los pesos que pusiste.','senalar'],
+ 16:['Informa, persuade, recuerda y construye relaciones. El descuento es apenas una de sus herramientas. Reducir toda la promoción a «dos por uno» es como decir que cocinar es solo echar sal.','guino'],
+ 17:['Cinco herramientas: publicidad, promoción de ventas, relaciones públicas, venta personal y marketing directo o digital. Es una caja de herramientas: con el martillo no ajustas tornillos. Elige según el objetivo y la etapa del cliente.','senalar'],
+ 18:['Dos señas para reconocerla: es pagada y el patrocinador se identifica. Va por medios físicos o digitales. Si tu primo te recomienda algo gratis y con cariño, no es publicidad, es tu primo.','senalar'],
+ 19:['Cupones, muestras, packs y descuentos: empujón de corto plazo. Mide el margen que de verdad agregas. Si siempre hay oferta, la gente aprende a esperarla y tu precio normal queda de adorno.','cabeza'],
+ 20:['Cuidan la reputación y los vínculos con los públicos. Si un periodista cuenta tu evento porque le pareció interesante, es cobertura editorial. Si le pagaste por el espacio, es publicidad. No las mezcles.','pensar'],
+ 21:['Conversar para entender la necesidad, explicar y negociar. Va perfecto en equipos industriales y B2B. Nadie compra una máquina enorme con un clic y un «ya fue»: ahí se pregunta, y bastante.','senalar'],
+ 22:['Correo consentido, buscadores, contenidos, redes, mensajería y automatización responsable. La palabra clave es consentimiento. Aparecer cada mañana en el celular de quien nunca te dio su número no es cercanía, es acoso con emojis.','cabeza'],
+ 23:['Atención, interés, deseo y acción: te veo, me intereso, lo quiero, lo compro. Funciona para ordenar mensajes. Pero no describe toda compra: a veces vuelves atrás, das vueltas y terminas en el paso dos otra vez.','senalar'],
+ 24:['Un mismo mensaje, tono, identidad y experiencia en todos los puntos de contacto. Si el anuncio promete entrega en 24 h, el almacén tiene que enterarse antes que el cliente. Coordinar también es comunicar.','senalar'],
+ 25:['Mercado meta, problema, objetivo SMART, propuesta, mensaje, medios, presupuesto y KPI. Todo en una hoja. Sin brief, pides «algo bonito» y recibes un unicornio cuando necesitabas consultas para un curso nocturno.','senalar'],
+ 26:['360 clics entre 12,000 impresiones, por 100, da 3%. O sea, de cada 100 veces que apareció, 3 terminaron en clic. Y clic no es compra: mirar la vitrina todavía es gratis.','animar'],
+ 27:['Aquí hay dos conversiones y no son la misma. De 360 visitas a 36 registros: 10%. De 36 registros a 9 compras: 25%. Fíjate siempre qué va abajo en la división, que ahí se decide todo.','guino'],
+ 28:['3,600 entre 900 da 4: por cada sol en anuncios, vendiste cuatro. ¿Ganaste tres? No tan rápido. Falta pagar el producto y la operación. ROAS no es ROI ni utilidad.','senalar'],
+ 29:['Campañas masivas y activaciones en muchos mercados. Lo interesante es debatir la consistencia: cómo se mantiene reconocible en lugares tan distintos. Y sin inventar resultados numéricos, aunque suenen convincentes.','pensar'],
+ 30:['Plaza: punto de recojo y pedidos digitales. Promoción: contenido y una oferta de prueba que se pueda medir. Las dos empujan rapidez y buen precio para estudiantes. Nadie corre maratón por un combo, así que pónganlo cerquita.','animar'],
+ 31:['Dibujen el camino del producto con flechas, desde quien lo hace hasta quien lo usa. Comparen directo, intermediado y omnicanal en la matriz. Y en cada flecha pregúntense qué podría salir mal.','pensar'],
+ 32:['Público, objetivo SMART, mensaje, dos medios, presupuesto e indicadores. Antes de dibujar el anuncio, terminen el brief. La tentación de empezar por los colores es fuerte, pero resistan, causa.','animar'],
+ 33:['Plaza y promoción se sientan a la misma mesa. Un integrante defiende lo que se promete y otro, lo que se puede entregar. Si se contradicen, mejor descubrirlo en el salón que con el cliente en la puerta.','senalar'],
+ 34:['Son tres divisiones y las tres van por 100. Lo que cambia es qué comparas: tiendas, clics o compras. Escribe primero la fórmula, después los números, y al final una frase que diga qué mide.','senalar'],
+ 35:['Ve como cliente de incógnito: compra, pregunta, espera y anota. Canal actual, dos competidores, promoción y experiencia. Luego propón una mejora que una plaza y promoción. Lentes oscuros opcionales.','animar']
+ }}
+// fin 12
 };
