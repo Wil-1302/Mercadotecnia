@@ -307,4 +307,48 @@ frases:{
  37:['De cinco a siete páginas, con matriz, 4 fuentes y APA 7. Busca tres segmentos de un negocio real y propón uno como candidato, con razones. Empieza por hablar con quien atiende: en diez minutos te cuenta media tarea.','animar']
  }}
 // fin 7
+,
+// sesión 8
+8:{
+ inicio:['¡Hola, pata! Ya formamos los grupos; ahora toca la parte valiente: elegir a quién atender y descubrir oportunidades. Te cuento lo esencial.','saludar'],
+ cierre:['¡Bien ahí! Ya sabes elegir a quién atender y distinguir una oportunidad de un antojo. Practica la matriz en el laboratorio y ve por tu examen.','celebrar'],
+ d:{
+ 2:['Tres grupos te tocan el timbre y solo tienes una silla libre. ¿A quién haces pasar? Fíjate en lo que te piden: justificar con datos. La corazonada sirve para elegir película, no para invertir.','pensar'],
+ 3:['Segmentar identifica grupos, mercado meta decide a cuáles atender primero y posicionamiento busca un lugar distintivo en la mente. Es como armar tu equipo: ves quiénes juegan, eliges titulares y defines con qué estilo sales.','senalar'],
+ 4:['Es el conjunto de compradores que decides servir, y ahí concentras producto, precio, canales, comunicación y servicio. Priorizar no es cerrarle la puerta en la cara a nadie: discriminar no es estrategia.','guino'],
+ 5:['El presupuesto, el personal, la capacidad y la distribución tienen límite. Es como dormir en pareja con una frazada chica: si jalas para un lado, destapas el otro. Busca el mejor ajuste entre lo atractivo y lo que puedes.','reir'],
+ 6:['STP viene del inglés: segmentation, targeting y positioning. En cristiano: identifico grupos, evalúo y selecciono, y defino una propuesta que se note diferente. Tres letras, tres decisiones, y siempre en ese orden.','senalar'],
+ 7:['Cuatro etapas: información, evaluación, elección y validación. La última es la que todos se olvidan. Es probar la sopa antes de servirla a toda la mesa: ajustas con resultados reales y te ahorras la cara de vergüenza.','senalar'],
+ 8:['2,000 clientes, 3 compras al año y S/ 40 dan S/ 240,000. ¡Pero no saques la calculadora de tu sueldo todavía! Es la demanda teórica del segmento, no lo que venderá tu empresa.','sorpresa'],
+ 9:['Un segmento chiquito que crece y es accesible puede ser más atractivo que un gigante dormido. Eso sí, revisa fuente, periodo y condiciones: que tu sobrino creciera diez centímetros este año no lo hará medir cuatro metros.','pensar'],
+ 10:['Mira rivales directos, sustitutos, precios y diferenciación. Y si no hay nadie compitiendo, no celebres tan rápido: el local de abrigos de piel en plena playa tampoco tiene competencia. Poca competencia no asegura demanda.','cabeza'],
+ 11:['¿Puedo contactarlos, venderles y entregarles? ¿A qué costo? Si para llegar a tu cliente necesitas bus, bote y burro, la logística se come tu ganancia. Suma publicidad, distribución, servicio y soporte.','senalar'],
+ 12:['Ingresos son compradores, por frecuencia, por ticket, por la participación que esperas. Luego réstale adquisición, producción, logística, atención y retención. Compara el margen, no el tamaño: mucho ruido puede dejar pocas monedas.','pensar'],
+ 13:['¿Encaja con lo que sabes hacer y con tus objetivos? Conocimiento, equipo, reputación y tecnología cuentan. Una empresa pequeña puede brillar en un nicho y ahogarse queriendo cubrir todo el país. Cada quien nada en su piscina, pe.','senalar'],
+ 14:['Seis criterios con sus pesos: 20, 15, 15, 20, 20 y 10. Cada nota va de 1 a 5. Y aquí muchos resbalan: en competencia, un 5 significa condiciones favorables, no que haya muchísimos rivales.','cabeza'],
+ 15:['Cada nota se multiplica por su peso y luego se suma todo. A llega a 3.85 y B a 3.65. A va primero, pero con estos supuestos: revisa las notas antes de sacar la chequera.','animar'],
+ 16:['Ahora mueve los pesos, cuidando que sigan sumando 100%, y vuelve a calcular. Piensa en el ganador como una mesa: lo empujas un poco y miras qué pasa. Haz tu cuenta antes de ver la respuesta.','pensar'],
+ 17:['Una sola oferta para un mercado amplio: simple y con posibles economías de escala. El riesgo es pasar por alto diferencias importantes. Es el polo de talla única: técnicamente entra, pero a nadie le queda pintado.','senalar'],
+ 18:['Varias ofertas para varios segmentos. Ganas pertinencia, pero suben los costos de desarrollo, operación y comunicación. Es como cocinar sin sal para el abuelo, picante para tu tío y vegetariano para tu hermana: todos felices, menos la cocina.','senalar'],
+ 19:['Todo el foco en uno o pocos segmentos. Te vuelves especialista y los conoces a fondo. El riesgo es depender de una demanda limitada: si solo vendes cuerdas para arpa, más te vale que nadie cambie de instrumento.','guino'],
+ 20:['Local es adaptar por zonas o comunidades; individual es personalizar según preferencias y con consentimiento. Cuidado con pasarse: «hola, vi que lloraste viendo una novela» ya no es servicio, da miedito.','pensar'],
+ 21:['Repaso rápido: indiferenciada, una oferta general; diferenciada, varias ofertas; concentrada, un nicho; micromarketing, ajustes locales o individuales. Mientras más adaptas, más recursos, datos y capacidades necesitas.','senalar'],
+ 22:['Una oportunidad pide cuatro cosas: cliente, problema, evidencia de demanda y capacidad de solución. «Se me ocurrió en la ducha» es un lindo comienzo, pero una idea creativa sola todavía no es oportunidad.','sorpresa'],
+ 23:['Cuatro lugares donde buscar: clientes, entorno, competidores y datos. Una queja repetida es un mapa del tesoro con mala letra. Aprende a leerla y ahí puede aparecer tu negocio.','senalar'],
+ 24:['PESTEL mira seis cosas del entorno: político, económico, social, tecnológico, ambiental y legal. Es sacar la cabeza por la ventana antes de salir: no controlas la lluvia, pero decides si llevas casaca.','senalar'],
+ 25:['Compara oferta, precio, canal, tiempo de entrega y soporte. Busca dónde hay clientes poco satisfechos o mal cubiertos. Y valida si pagarían por la mejora: decir «qué chévere» es gratis, sacar la billetera no.','pensar'],
+ 26:['Observa qué intenta lograr la persona y con qué tropieza. Pregunta qué es difícil, qué usa hoy y cuánto le cuesta. Si alguien arregla algo con cinta adhesiva y fe, ahí tienes una necesidad mal atendida.','pensar'],
+ 27:['Integra búsqueda, compra, pagos y logística, así que conveniencia y confianza son buenas pistas para investigar. Pregúntate quién necesita más seguridad, rapidez o asesoría. Y sin inventar datos de adentro: no trabajamos ahí.','pensar'],
+ 28:['Hay gente que ve terror a medianoche y gente que ve concursos de pasteles para dormir. Gustos distintos, necesidades distintas. Puede haber oportunidad en contenidos de nicho, pero primero se valida la demanda.','guino'],
+ 29:['Tres segmentos y una oportunidad: cursos prácticos de noche para profesionales con poco tiempo. ¿Se lanza ya? No: encuesta de horario, disposición de pago, competencia y un piloto. Primero la muestra gratis, después el balde completo.','senalar'],
+ 30:['Es un embudo: 1,500 personas, 600 interesados, 150 clientes y S/ 18,000 de ingresos brutos. En cada paso se cae gente, como en el gimnasio pasando enero. Faltan costos, capacidad, frecuencia y periodo.','animar'],
+ 31:['Cada venta deja 65 soles. Por 150 son 9,750, y quitando los 5,000 fijos quedan 4,750. ¡De 18,000 a 4,750! Por eso no confundas lo que entra con lo que se queda, causa.','sorpresa'],
+ 32:['Problema, solución hipotética y prueba, en ese orden. Son 15 entrevistas y un piloto, para medir interés y conversión. Preguntar a tu mamá no cuenta: a ella todo lo tuyo le parece brillante.','senalar'],
+ 33:['Traigan los segmentos de la sesión 07 y pásenlos por los seis criterios. Cada nota lleva su porqué al costado. Y si al final gana el que no querían, respiren hondo y respeten la cuenta.','animar'],
+ 34:['Vayan al negocio y miren un rato en silencio: quién espera, quién se queja, quién se va. Busquen tres necesidades desatendidas, dos competidores y una tendencia. Cada propuesta, con su evidencia y su riesgo.','pensar'],
+ 35:['Tres minutos vuelan, así que ensayen con reloj. Tamaño, acceso, competencia, margen y capacidad deben aparecer. Y recuerden: si alguien hace una pregunta difícil, no es el enemigo, les está regalando una mejora.','animar'],
+ 36:['Es una cadena: personas por interés, por conversión, y al final por ticket. Ve anotando cada resultado con su nombre para no mezclarlos. Luego pregúntate qué no te dice ese número: ahí están las limitaciones.','senalar'],
+ 37:['Imagina que el emprendimiento es tuyo y la plata sale de tu bolsillo. Compara los dos caminos con cinco criterios y elige una cobertura. No hay premio por la más valiente, sino por la mejor sustentada.','pensar']
+ }}
+// fin 8
 };
