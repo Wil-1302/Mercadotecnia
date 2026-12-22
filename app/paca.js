@@ -396,4 +396,43 @@ frases:{
  38:['Un distrito, una empresa pequeña y comida saludable. Propón cobertura, canal, mensaje y métrica, y que los cuatro se lleven bien entre sí. Luego cuenta qué alternativa dejaste en la banca y por qué.','pensar']
  }}
 // fin 9
+,
+// sesión 10
+10:{
+ inicio:['¡Hola! Hoy buscamos un sitio muy peleado: un lugarcito dentro de la mente del cliente. Vamos con posicionamiento y propuesta de valor. Te cuento lo esencial.','saludar'],
+ cierre:['¡Te ganaste un lugar en mi mente! Ya sabes posicionar, prometer con pruebas y leer un mapa perceptual. Mueve los puntos en el laboratorio y ve por el examen.','celebrar'],
+ d:{
+ 2:['Café parecido, promesas distintas. Haz la prueba con tu pareja de estudio: tres palabras para una marca, sin pensarlo mucho. Lo primero que sale es lo que la marca logró dejar en la cabeza.','pensar'],
+ 3:['Es el lugar distintivo que la marca busca ocupar en la mente, frente a otras opciones. No es solo logo ni eslogan. Es como el apodo del barrio: tú puedes proponerlo, pero los demás deciden si se queda.','senalar'],
+ 4:['Deseado es lo que la empresa quiere que piensen. Imagen es lo que piensan de verdad. Reputación es lo acumulado con el tiempo. Tú crees que cantas lindo, la ducha aplaude y los vecinos tienen otra versión.','reir'],
+ 5:['Son los beneficios relevantes que prometes a un cliente específico. Qué resuelves, qué beneficio das y por qué te preferirían. Y con respaldo real: una promesa sin prueba es horóscopo.','senalar'],
+ 6:['La diferenciación está en la oferta; el posicionamiento, en la mente. Si tu licuadora tiene catorce velocidades y nadie pasa de la segunda, la diferencia existe, pero no crea valor.','pensar'],
+ 7:['Cuatro piezas: cliente, necesidad, beneficio y diferencial. Para quién, qué atiende, qué resultado da y por qué elegirte. Si borras el nombre de tu marca y sirve igual para la de enfrente, falta el diferencial.','senalar'],
+ 8:['Clases grabadas es el atributo; estudiar cuando puedes es el beneficio; el acceso demostrable es la evidencia. Pregunta siempre «¿y eso a mí qué me da?». El cliente la piensa, aunque por educación no la diga.','guino'],
+ 9:['Relevante, diferenciado, creíble y consistente. Recuérdalo con R, D, C, C. Son como las llantas del auto: con tres ruedas buenas y una baja, igual te quedas en la carretera.','senalar'],
+ 10:['Cuatro bases: atributo, beneficio, uso u ocasión, y categoría o usuario. Una misma mochila puede ser la más resistente, la más cómoda, la de los viajes o la de quien lleva laptop. Escoge por dónde entrar.','senalar'],
+ 11:['Los ejes son atributos que le importan al consumidor y los puntos salen de lo que perciben los clientes. La empresa no se pone la nota sola. Si fuera así, todos estaríamos en la esquina de «maravilloso».','cabeza'],
+ 12:['A está en 2 y 2, B en 4 y 5, C al medio con 3 y 3. Son datos inventados para practicar. Mira bien la hoja: los espacios vacíos también hablan, aunque falta saber si ahí vive alguien.','pensar'],
+ 13:['Encuesta a gente del mercado meta, usa la misma escala para todas las marcas, promedia y grafica. Si a una la evalúas del 1 al 5 y a otra con caritas felices, después no hay cómo compararlas.','senalar'],
+ 14:['Suma y divide entre cinco. A tiene 20 puntos: promedio 4. B tiene 15: promedio 3. En esta muestra se percibe más rápida A. Pero cinco opiniones son una mesa de amigos, no todo el país.','animar'],
+ 15:['La propuesta dice qué hacen y qué ganas: recogen, entregan y tú ahorras tiempo. Pero antes de prometer, validen cobertura, puntualidad, costos y horarios. Nadie quiere ir a una entrevista esperando su único pantalón.','senalar'],
+ 16:['Para tal segmento, la marca es tal categoría, que ofrece tal beneficio, porque tal razón. Es de uso interno: ordena las decisiones del equipo. Si la pones tal cual en un afiche, la gente bosteza a la mitad.','senalar'],
+ 17:['Encaja en la plantilla: estudiantes de ingeniería, centro de formación práctica, dominar software, proyectos guiados. Luego revisa tres cosas: distintiva, relevante y demostrable. Si pasa las tres, saca pecho.','guino'],
+ 18:['A un lado el cliente: tareas, frustraciones y alegrías. Al otro la oferta: productos, aliviadores y creadores de alegrías. El encaje es que calcen, como tapa con su táper. Y todos sabemos lo difícil que es encontrar esa tapa.','senalar'],
+ 19:['La frustración es no saber cuándo llega el almuerzo. Uno mira la puerta, mira el reloj, mira la planta y ya le parece ensalada. El aliviador es el horario programado y el seguimiento del pedido.','reir'],
+ 20:['Sub: no se nota qué te hace distinto. Sobre: te ven demasiado estrecho. Confuso: mensajes que se contradicen. Dudoso: nadie te cree. «Barato, exclusivo, familiar, extremo y gourmet» es confuso con premio.','senalar'],
+ 21:['Reposicionar es cambiar el lugar que ya ocupas, porque cambiaron necesidades, rivales, tecnología o percepción. Es como cambiar de look: puede salir genial, pero avisa bien, no vaya a ser que tus clientes no te reconozcan.','pensar'],
+ 22:['Las 4P deben contar la misma historia. Producto que cumple, precio coherente, canales que ayudan y promoción con evidencias. Si una P desafina, se escucha en todo el coro, pe.','senalar'],
+ 23:['Prometen 30 minutos y llegan en 55. El hambre no perdona esas matemáticas. Hay dos salidas honestas: mejorar la operación o prometer algo que sí puedas cumplir y verificar.','cabeza'],
+ 24:['«Somos los mejores» lo dice todo el mundo, hasta el que recién abrió ayer. En cambio, talleres de Excel con casos y asesoría semanal es específico y se puede verificar. Falta probar que los clientes lo valoran.','guino'],
+ 25:['Cuatro preguntas cortas y poderosas: qué problema busca resolver, qué compara, qué marca recuerda y qué tendría que mejorar una nueva. El truco es quedarse callado después de preguntar. Cuesta, pero ahí sale el oro.','pensar'],
+ 26:['Repasa lo que afirmaste hoy y ponle etiqueta a cada frase: ¿tengo pruebas o lo estoy suponiendo? No está mal suponer; lo malo es disfrazar la suposición de verdad y sacarla a pasear.','pensar'],
+ 27:['Tres marcas, dos ejes y un mapa. Elijan atributos que la gente de verdad compare. Si los datos son simulados, escríbanlo bien grande: ser honestos en el gráfico también da puntos.','animar'],
+ 28:['Empiecen por el lado del cliente, no por lo que ustedes quieren vender. Tareas, frustraciones y alegrías primero; la oferta después. Y marquen qué partes son hipótesis por validar, que seguro son varias, causa.','senalar'],
+ 29:['Tres minutos para decir para quién, qué y por qué creerles. Cuando critiquen a otro equipo, hagan sándwich: algo bueno, algo por mejorar y algo bueno. Así nadie sale con el orgullo aplastado.','animar'],
+ 30:['Elige dos ejes donde las academias de verdad se separen, ubica a A y a B, y mira qué parte de la hoja quedó libre. Desde ahí propones la nueva. Y anota qué datos reales harían falta.','pensar'],
+ 31:['Un solo segmento, aunque los otros dos te miren feo. Luego necesidad, beneficio, diferencial y razón para creer. Tienes 45 palabras como máximo, así que cada adjetivo debe pagar su pasaje.','senalar'],
+ 32:['Pon la promesa a la izquierda, el horario real a la derecha, y compáralos. Después arregla las dos cosas que te piden: el mensaje y la operación. Que lo que se dice y lo que se hace vayan de la mano.','pensar']
+ }}
+// fin 10
 };
