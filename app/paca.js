@@ -216,4 +216,51 @@ frases:{
  },
  despues:{30:['Un consejo: cuando aparezcan dos términos juntos, pregúntate qué responde cada uno. Si contestan preguntas distintas, no significan lo mismo.','guino']}}
 // fin 5
+,
+// sesión 6
+6:{
+ inicio:['¡Hola, causa! Hoy nos metemos en la cabeza del comprador, con permiso y sin desordenar nada. Te cuento lo esencial.','saludar'],
+ cierre:['¡Qué bacán! Ya entiendes por qué alguien entra por un lapicero y sale con agenda nueva. Juega con los factores en el laboratorio y demuestra lo que sabes en el examen.','celebrar'],
+ d:{
+ 2:['Mismo sueldo, celulares distintos. Si el precio lo explicara todo, tendrían el mismo. Comprar es una decisión económica, social y psicológica. A veces compra la billetera y a veces compra el corazón.','pensar'],
+ 3:['Quédate con cuatro verbos: seleccionar, comprar, usar y evaluar. No es solo el momento de pagar. Y sirve para entender al cliente antes de diseñar producto, precio, canal y comunicación.','senalar'],
+ 4:['Entran estímulos de marketing y del entorno, y sale una respuesta: qué, dónde, cuándo y cuánto compra. Lo de adentro es la caja negra: no se ve. Como cuando preguntas «¿qué tienes?» y te dicen «nada».','sorpresa'],
+ 5:['Cinco factores: cultura, sociedad, persona, psicología y situación. El situacional es lo que pasa justo en ese momento. Cuéntalos con los dedos de una mano: si te sobra un dedo, te falta un factor.','senalar'],
+ 6:['Cultura son valores, ideas y prácticas que aprendemos. Subcultura, grupos con experiencias o referentes propios. Y la clase o entorno social se relaciona con el consumo y el acceso. Nadie nace pidiendo ají: se aprende en la mesa.','pensar'],
+ 7:['La celebración cambia según la región, y la comida también. Hablarle de panetón a alguien en pleno carnaval es llegar con regalo a la fiesta equivocada. Respeta el significado cultural y no copies la campaña sin mirar.','guino'],
+ 8:['Familia, grupos de referencia, y roles o estatus: todo eso es social. La familia influye en la necesidad, la marca y el presupuesto. Es esa tía que dice «esa marca no, hijito», y se acabó la discusión.','senalar'],
+ 9:['Vas a probar un restaurante nuevo y preguntas al grupo. ¿Por qué? Porque no quieres equivocarte. Mientras más riesgo o menos experiencia hay, más pesan los demás. Con tu café de siempre no consultas a nadie.','reir'],
+ 10:['Aquí manda la propia persona: edad y ciclo de vida, ocupación, situación económica, estilo de vida y personalidad. A los veinte buscas parlante; a los cincuenta buscas silla con buen respaldo.','senalar'],
+ 11:['Viaja cada semana, así que valora una laptop liviana y con buena batería. Ocupación y estilo de vida cambian los atributos que importan. Carga una pesada por tres aeropuertos y lo entiendes con la espalda.','pensar'],
+ 12:['Motivación te empuja, percepción interpreta, aprendizaje recuerda, y creencias y actitudes te inclinan a favor o en contra. Todo pasa en la mente. Si está dentro de la cabeza, piensa en factor psicológico, pe.','senalar'],
+ 13:['En el mismo gimnasio hay quien va por salud, quien va por rendimiento, quien busca grupo y quien solo va por la foto del espejo. El producto es igual, la motivación no. Pregunta antes de suponer.','guino'],
+ 14:['Cuando buscas zapatillas, de pronto ves zapatillas por todos lados. Eso es atención selectiva. Y luego cada quien interpreta según sus experiencias y creencias: el mismo mensaje puede entenderse distinto.','sorpresa'],
+ 15:['Tiempo, lugar, ocasión y estado. Nunca vayas al supermercado con hambre: vuelves con medio pasillo en la bolsa. Eres la misma persona, pero la situación cambió.','senalar'],
+ 16:['Un paraguas y varios factores a la vez. Lluvia y urgencia: situacional. Consejo del colega: social. Presupuesto: personal. En un caso real casi nunca aparece uno solo, así que búscalos todos.','animar'],
+ 17:['Hazte dos preguntas: ¿la compra me importa mucho?, ¿veo muchas diferencias entre marcas? Sí y sí: complejo. Sí y no: disonancia. No y no: habitual. No y sí: búsqueda de variedad. Con esa tablita no fallas.','pensar'],
+ 18:['Laptop costosa: compleja. Servicio importante con opciones parecidas: disonancia. Lo de siempre, por costumbre: habitual. Y el snack de sabor rarísimo que probaste solo por probar: variedad. Te miro a ti.','reir'],
+ 19:['Cinco pasos en fila: reconocer la necesidad, buscar información, evaluar alternativas, decidir y evaluar después de la compra. Apréndelos en orden, porque ordenar etapas es pregunta fija de práctica.','senalar'],
+ 20:['La necesidad nace de la distancia entre cómo estás y cómo quieres estar. Puede venir de adentro, como el hambre o el cansancio, o de afuera, como un anuncio o una recomendación. El olor a pan recién salido cuenta como ayudita externa.','pensar'],
+ 21:['Qué palta: tu celular muere a media tarde y tú lo persigues con el cargador por toda la facultad. Eso es la situación actual. La deseada es que dure todo el día. La necesidad es autonomía y seguir en comunicación.','cabeza'],
+ 22:['Interna es lo que recuerdas; externa es lo que preguntas, lees o visitas. ¿Cuánto buscas? Depende del riesgo, la importancia, lo que ya sabes y el tiempo que tengas. Para un chicle no abres diez reseñas.','senalar'],
+ 23:['Las tendencias muestran lo que la gente busca, y se actualizan cada semana. Pero buscar no es comprar. Yo he buscado casas con piscina y sigo durmiendo en el corral.','guino'],
+ 24:['Precio, calidad, marca, atributos, riesgo y servicio, pero no todos pesan igual. Cada consumidor le pone su propio peso a cada criterio. Por eso dos amigos miran lo mismo y eligen distinto.','senalar'],
+ 25:['El A gana en precio; el B gana en cámara y batería. ¿Cuál es mejor? Depende de qué pese más para el cliente. Si manda la cámara y la batería, B se lo lleva aunque cueste más.','pensar'],
+ 26:['Ya lo tenías decidido y, zas, no hay tu talla. Preferir no siempre termina en comprar: puede cambiar por disponibilidad, precio final, opiniones, financiación o algo inesperado. Hasta la caja puede pasar de todo.','sorpresa'],
+ 27:['Aquí se compara lo que recibiste con lo que esperabas. De ahí salen recompra y recomendación, o queja, devolución y abandono. La venta terminó en la caja, pero la historia sigue en tu casa.','senalar'],
+ 28:['Pagaste y de madrugada sigues mirando la otra laptop: «¿y si era esa?». Esa duda después de una compra importante es disonancia poscompra. La empresa ayuda con información, soporte y acompañamiento al inicio.','cabeza'],
+ 29:['Las cinco etapas son un mapa, no un riel de tren. En la vida real vas y vienes entre buscar y evaluar, y en compras habituales te saltas media ruta. Úsalo para ordenar tu análisis.','guino'],
+ 30:['Sigue la laptop de principio a fin: falla el equipo, influyen trabajo, presupuesto, colegas y experiencia, se busca, se evalúan batería, peso, precio y garantía, y el uso real da el veredicto final.','animar'],
+ 31:['Cinco factores, cinco etapas, y las etapas se pueden acortar o repetir. Y lo más importante: comprender para crear valor, no solo para persuadir. Entender al cliente no es buscarle el lado débil.','senalar'],
+ 32:['Cinco rápidas. Ubica primero si te hablan de un factor o de una etapa, y luego responde.','animar'],
+ 33:['Elige una compra que hayas hecho hace poco y sé sincero contigo. Busca un factor de cada tipo y explica cómo influyó. Si pones «me gustó» y nada más, tu mapa se queda sin calles.','pensar'],
+ 34:['Recorre las cinco etapas y, en cada una, anota de dónde saca información. Después marca los puntos donde podría arrepentirse o cambiar de opción. Esos son los puntos críticos.','senalar'],
+ 35:['La regla es ayudar a decidir mejor, sin engaño ni presión. Una acción por etapa, y di qué beneficio trae al consumidor. Si tu idea solo funciona cuando el cliente no lee la letra chiquita, bórrala.','animar'],
+ 36:['Subraya cada verbo del caso: consultar, comparar, revisar. Luego pregúntate dos cosas por separado: qué factores influyeron y qué etapas aparecen. Dos columnas en tu hoja y se ordena solito.','pensar'],
+ 37:['Vuelve a las dos preguntas: ¿le importa mucho esa compra?, ¿ve grandes diferencias entre marcas? Con esas dos respuestas ubicas el tipo de comportamiento. No olvides justificar, que ahí está el puntaje.','pensar'],
+ 38:['Multiplica cada nota por su peso y suma. Los pesos son 30%, 30% y 40%, así que deben dar 100%. Hazlo en tabla y sin saltarte ningún producto, que el error siempre se esconde en la última fila.','senalar'],
+ 39:['Toma una compra real y arma el recorrido: factores, cinco etapas, puntos de contacto y tres recomendaciones. Cada conclusión con su evidencia. Aquí nadie te cree por tu cara bonita, sino por tus pruebas.','animar']
+ },
+ despues:{32:['Buen hábito para el examen: distingue lo que pasa muchas veces de lo que pasa en toda compra. Esa diferencia define más de una respuesta.','guino']}}
+// fin 6
 };
