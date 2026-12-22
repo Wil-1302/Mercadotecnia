@@ -171,4 +171,49 @@ frases:{
  },
  despues:{30:['Para llevar: el plan parte del cliente, y el control lo alimenta de nuevo. Con esas dos ideas resuelves varias preguntas.','guino']}}
 // fin 4
+,
+// sesión 5
+5:{
+ inicio:['¡Pasa, pasa, que el mercado está abierto! Hoy vemos qué es un mercado, qué tipos hay y cómo analizarlo. Te cuento lo esencial.','saludar'],
+ cierre:['¡Bien jugado! Ya sabes mirar un mercado con varios lentes y calcular su tamaño. Pasa por el laboratorio, clasifica todo lo que se mueva y luego ve por el examen.','celebrar'],
+ d:{
+ 2:['Cuatro verbos para hoy: identificar, clasificar, caracterizar y aplicar. Al terminar vas a mirar hasta el carrito de emoliente y decir a qué mercado pertenece.','senalar'],
+ 3:['El mismo café puede ir a una casa, a una cafetería o a un hotel. Antes de responder, mira quién compra y para qué lo quiere. La clave ya te la dieron: el tipo depende del criterio que uses.','pensar'],
+ 4:['Para tener mercado necesitas compradores actuales y potenciales, con una necesidad o interés, capacidad de intercambio y forma de llegar a quien ofrece. No es solo un local con puestos: puede ser digital, local o global.','senalar'],
+ 5:['Demanda, oferta, intercambio y entorno. Unos buscan, otros ofrecen, ambos dan y reciben valor, y alrededor hay reglas, tecnología, economía y cultura. Como una pollada: sin gente, sin pollo o sin permiso, no hay fiesta, pe.','senalar'],
+ 6:['El mercado se mira desde quien compra; la industria, desde las empresas parecidas que venden. Movilidad incluye bus, bici y mototaxi, no solo autos. Si los confundes, dejas fuera a la mitad de tus rivales.','guino'],
+ 7:['Tamaño, crecimiento, competencia, acceso y dinamismo. Dinamismo es que cambian las necesidades, la tecnología o las reglas. Acuérdate de los que alquilaban películas: el mercado se movió y ellos no.','senalar'],
+ 8:['Piensa en cuatro lentes de distinto color: comprador, geografía, producto y competencia. El mercado es el mismo, pero con cada lente ves otra cosa. Di siempre qué lente llevas puesto, causa.','pensar'],
+ 9:['Aquí la pregunta es quién compra y para qué. Consumidores, para uso personal; empresas, para producir u operar; intermediarios, para revender; gobierno e instituciones, para cumplir sus funciones y dar servicios.','senalar'],
+ 10:['B2C: la persona o el hogar compra para sí. Pesan el precio, la emoción, el hábito, la marca y la conveniencia. Por eso entras por leche y sales con galletas, chicle y cero remordimiento.','reir'],
+ 11:['B2B: una empresa compra para operar, producir o dar otro servicio. Es más técnico, se negocia y se piden resultados. Nadie compra una excavadora porque combinaba con sus zapatillas.','senalar'],
+ 12:['El intermediario compra para revender o distribuir. No se enamora del producto: mira margen, rotación, disponibilidad y soporte. Si no se mueve del estante, para él es puro adorno.','guino'],
+ 13:['Entidades públicas, hospitales y universidades compran con procedimientos, especificaciones, presupuesto y cumplimiento. Aquí el papeleo va en serio: un requisito olvidado y te quedas mirando desde la tribuna.','pensar'],
+ 14:['¡La laptop es la misma! Si la compra una persona para estudiar, B2C; si la mina compra 50 para sus supervisores, B2B. No mires el producto, mira quién lo compra y para qué.','sorpresa'],
+ 15:['De chico a grande: local es tu ciudad, distrito o zona próxima; regional, varias provincias o regiones; nacional, todo el país; internacional o global, varios países. Es como ir alejando el mapa en el celular.','senalar'],
+ 16:['Bienes, que se tocan; servicios, que se viven; digital, como software y contenidos en línea; e industrial, insumos y equipos para producir. Pista: si te cae en el pie y duele, es un bien tangible.','pensar'],
+ 17:['Números para recordar: 18.7 millones de compradores en línea, 335 mil comercios que venden por internet, y 40% del ecommerce pasa por marketplaces. Es más gente que en Gamarra en plena Navidad.','sorpresa'],
+ 18:['Es un marketplace digital: conecta a quien compra con quien vende. El vendedor publica, cobra y gestiona envíos; el comprador busca variedad, precio, seguridad y entrega. Junta relaciones B2C con negocios que venden.','senalar'],
+ 19:['Ve de más oferentes a menos: competencia perfecta, muchos y con producto igual, que es un modelo teórico; monopolística, muchos pero diferentes; oligopolio, pocos; y monopolio, uno solo o dominante.','senalar'],
+ 20:['Que el nombre no te engañe: monopolística no es monopolio. Hay muchos, pero cada uno con su estilo: marca, calidad, ubicación, experiencia o servicio. Como las juguerías del mercado: todas venden jugo y tú defiendes la tuya a muerte.','guino'],
+ 21:['Pocos jugadores y todos mirándose de reojo. Si uno baja el precio, los otros reaccionan. Por eso se observan precio, capacidad, innovación y barreras de entrada. Es una partida de cartas, pero con gerentes.','pensar'],
+ 22:['Un solo oferente en el mercado relevante, por regulación, infraestructura, propiedad exclusiva o barreras muy altas. Antes de gritar «¡monopolio!», define bien el mercado. La única bodega de tu cuadra no es la única de tu barrio.','pensar'],
+ 23:['B2B responde quién compra; oligopolio responde cuántos compiten. Mezclarlos es como preguntar «¿tu primo es alto o vive en Tarma?». Una empresa puede ser B2B, nacional, de servicios y oligopólica a la vez.','cabeza'],
+ 24:['Cinco preguntas para tu radiografía: quién compra y por qué, cuántos y cuánto compran, quiénes compiten, por dónde se llega y qué está cambiando. Cliente, tamaño, oferta, acceso y tendencia.','senalar'],
+ 25:['Volumen se cuenta en unidades, clientes o transacciones; valor se cuenta en plata. 10,000 compras por S/ 50 dan S/ 500,000. Si la respuesta lleva soles, te pidieron valor.','senalar'],
+ 26:['Tres datos y a multiplicar: compradores, compras al año y ticket. 2,000 por 3 por 40 da S/ 240,000 al año. Ese es el tamaño de la torta completa, no la tajada que te toca a ti.','animar'],
+ 27:['Son cuatro: económicas, como el capital; comerciales, como la marca; tecnológicas, como una patente; y regulatorias, como un permiso. Es la puerta de la discoteca: si no cumples, miras desde la vereda.','senalar'],
+ 28:['Un solo producto y varios mercados: hogares por web es B2C; cafeterías y hoteles, B2B. El alcance puede ser local, nacional o de exportación. Y la competencia se analiza según el mercado relevante y la diferenciación.','guino'],
+ 29:['Resumen de bolsillo: compradores, necesidad y capacidad de intercambio; los tipos dependen del criterio; y cinco características. Con eso reconoces dónde competir y qué información te falta.','animar'],
+ 30:['Cinco afirmaciones. Recuerda ponerte el lente correcto antes de responder cada una.','animar'],
+ 31:['«Mi mercado es todo el Perú» suena grandazo, pero dice poquito. ¿Qué le preguntarías para que esa frase te sirva de algo? Usa las características que acabamos de ver como guía.','pensar'],
+ 32:['Toma cada caso y pásale los criterios uno por uno: comprador, geografía, objeto y canal. Si dudas entre dos opciones, justifica. En esta matriz, una buena razón vale tanto como la casilla.','pensar'],
+ 33:['Elige un mercado que puedas visitar caminando. Mira quién compra, qué necesita, qué se ofrece y quién compite. Estima el tamaño con lo que tengas y busca dos tendencias y dos barreras. Lleva libreta, no solo ganas de jama.','animar'],
+ 34:['Ya tienes los dos grandes números: compradores y comercios. Ponte en el lugar de alguien que recién abre su tienda en línea: ¿qué le da ilusión y qué le quita el sueño? Cada conclusión, con su dato al lado.','pensar'],
+ 35:['Son cuatro casos y tres criterios: tipo de comprador, alcance y objeto de intercambio. Hazte una tablita y ve llenando casilla por casilla. Si un caso admite más de una respuesta, dilo y explica por qué.','senalar'],
+ 36:['Multiplica compradores, frecuencia y ticket, y no te olvides de poner «al año». Luego piensa qué está suponiendo ese número que en la vida real quizá no se cumple. Ahí están tus dos limitaciones.','senalar'],
+ 37:['Cuenta cuántas empresas mandan en la categoría y compáralo con las cuatro estructuras. Pero no firmes la sentencia todavía: di qué te falta averiguar para concluir sin meter la pata.','pensar']
+ },
+ despues:{30:['Un consejo: cuando aparezcan dos términos juntos, pregúntate qué responde cada uno. Si contestan preguntas distintas, no significan lo mismo.','guino']}}
+// fin 5
 };
