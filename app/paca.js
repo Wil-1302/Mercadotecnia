@@ -646,4 +646,45 @@ frases:{
  34:['Tres cálculos con primos conocidos: adopción, variación y matriz ponderada. En la variación, divide siempre entre el valor inicial. Y en la matriz, cada nota con su peso, sin intercambiar parejas.','senalar']
  }}
 // fin 15
+,
+// sesión 16
+16:{
+ inicio:['¡Llegamos a la última, causa! Hoy todo lo que aprendiste se junta en un solo documento: el plan de marketing. Te cuento lo esencial.','saludar'],
+ cierre:['¡Llegaste al final de las 16 sesiones! Qué orgullo, de verdad. Ya puedes armar un plan completo y defenderlo. Practica en el laboratorio, rinde el examen y luego ve por el simulacro general.','celebrar'],
+ d:{
+ 2:['Un documento de decisiones coordinadas: conecta situación, clientes, estrategia, ejecución y control. Si es solo una lista de publicaciones, es una agenda. Si es solo una proyección de ventas, es un deseo con decimales.','senalar'],
+ 3:['Crea valor para tres: el cliente, que recibe beneficios relevantes; la empresa, que logra relaciones, ingresos y aprendizaje; y la sociedad, con prácticas responsables. Un trato donde los tres salen con cara de foto buena.','senalar'],
+ 4:['Resumen, diagnóstico, objetivos, estrategia, acciones, presupuesto, cronograma, indicadores y evaluación. ¿Te suena? Es todo el curso en fila. Como el capítulo final donde vuelven a salir todos los personajes.','senalar'],
+ 5:['Se lee primero, pero se escribe al final. Cabe en una página: oportunidad, segmento, propuesta de valor, metas y recursos. Es el tráiler de tu plan, y nadie hace el tráiler antes de filmar la película.','guino'],
+ 6:['Ventas, márgenes, portafolio, capacidades, canales y marca. Separa lo medido de lo que el equipo cree, porque todo equipo se cree guapo en su propio espejo. Ahora piensa: ¿qué recurso tuyo es diferencial de verdad?','pensar'],
+ 7:['PESTEL otra vez: política, economía, sociedad, tecnología, ambiente y legislación. Suma competencia, sustitutos, proveedores y hábitos. Y prioriza: no todo lo que sale en las noticias mueve tu propuesta de valor.','senalar'],
+ 8:['El FODA solo es una lista; cruzado, se vuelve plan. FO: uso mi fuerza para aprovechar. DO: corrijo aprovechando. FA: uso mi fuerza para defenderme. DA: reduzco lo débil para que no me golpeen.','senalar'],
+ 9:['Abastecimiento local más demanda de meriendas prácticas: ahí nace la estrategia FO, comunicar origen y conveniencia en puntos universitarios. Es juntar el hambre con las ganas de comer, pero con fundamento.','guino'],
+ 10:['Entrevistas, observación, encuestas y análisis de compras. Mide el problema, la frecuencia, el presupuesto y los criterios. Y anota el tamaño de tu muestra: «todos opinan» no vale si «todos» eran tú y tu gato.','pensar'],
+ 11:['Segmenta por necesidades y comportamientos, no solo por edad. Mira tamaño, acceso, rentabilidad y encaje. Luego define un segmento principal y uno secundario, con su justificación. Protagonista y actor de reparto.','senalar'],
+ 12:['Trabajo por resolver es lo que la persona intenta lograr. Aquí, comer algo rápido entre clases, mientras camina, contesta y busca su salón. Describe contexto, obstáculos y criterios, y valida con evidencia, sin estereotipos.','pensar'],
+ 13:['Para tal segmento, la marca ofrece tal beneficio, por tal razón. Corta y demostrable. Si para explicarla necesitas una pizarra y media hora, todavía le sobra tela.','senalar'],
+ 14:['Trabajos, dolores y ganancias del cliente, conectados con tus beneficios. Aquí: snack portable, información nutricional clara y compra rápida. Portable de verdad, que aguante la mochila sin salir convertido en polvo.','senalar'],
+ 15:['1,200 unidades en 12 semanas, o sea 100 por semana. Dicho así, la montaña ya parece cerrito. Y separa bien las metas de negocio, de marketing y de comunicación.','animar'],
+ 16:['Arriba la meta comercial; para eso hacen falta pedidos, para eso visitas cualificadas y para eso alcance. Cada nivel con su KPI y su responsable. Publicar cincuenta veces es actividad; vender es resultado.','senalar'],
+ 17:['Dos preguntas: ¿producto nuevo?, ¿mercado nuevo? No y no, penetración. Uno solo, desarrollo de mercado o de producto. Sí y sí, diversificación, con más incertidumbre: es mudarte de país y cambiar de idioma el mismo día.','pensar'],
+ 18:['Atributos, calidad, presentación, marca y servicio, alineados con el posicionamiento. Y comprueba que se pueda producir. Los planes aguantan todo en el papel; la cocina, no tanto.','senalar'],
+ 19:['Costo, valor percibido, competencia y sensibilidad. Antes de lanzar una promoción, revisa el margen unitario. Vender al dos por uno cuando ganas tres soles es correr rapidísimo en la dirección equivocada.','cabeza'],
+ 20:['Puntos de venta, venta directa, distribuidores y canales digitales. Evalúa cobertura, disponibilidad, entrega y experiencia. En el ejemplo, módulos universitarios más pedidos digitales: estar donde al estudiante le suena la barriga.','senalar'],
+ 21:['Contenido, publicidad, relaciones y promociones, con un mismo mensaje: beneficio, evidencia y llamado a la acción. Planifica frecuencia, canal, público, presupuesto y medición. Que tu público te reconozca hasta con los ojos medio cerrados.','senalar'],
+ 22:['Producto premium con precio bajo y sin margen, no cuadra. Prometer rapidez y entregar lento, tampoco. Es salir de etiqueta y con pantuflas. Usa una matriz para revisar que cada P refuerce el posicionamiento.','cabeza'],
+ 23:['Descubrir, comparar, comprar, usar y recomendar. El momento de verdad es ese instante en que el cliente te juzga. Como la primera cucharada cuando alguien estrena receta: todos miran tu cara. Busca fricciones y ponles responsable.','senalar'],
+ 24:['Actividad, objetivo, público, responsable y recursos. Inicio, cierre, indicador, meta y evidencia. En la degustación mide pruebas y también compras. Mucha gente prueba tres veces «para estar segura» y se va feliz.','senalar'],
+ 25:['Semanas 1 y 2, validar. De la 3 a la 8, ejecutar y optimizar. De la 9 a la 12, escalar lo eficaz y documentar. Primero mojas el dedo del pie, después te tiras a la piscina.','senalar'],
+ 26:['Separa lanzamiento, gastos fijos y variables. Reparte entre contenido, promoción, logística y medición. Y guarda para contingencias, porque los imprevistos nunca avisan y siempre traen boleta.','senalar'],
+ 27:['De los S/ 8,000: publicidad 2,800, activaciones 2,000, contenido 1,600, analítica 800 y reserva 800. Suma y verifica: 35, 25, 20, 10 y 10 hacen el 100%. Si te da 105%, alguien está soñando.','animar'],
+ 28:['12 menos 7 deja S/ 5 por unidad. 5 entre 12, por 100, es 41.67%. Con cada snack vendido, cinco soles se quedan ayudando a pagar los costos fijos. Buenos muchachos esos cinco soles.','senalar'],
+ 29:['6,000 entre 5 da 1,200 unidades. ¿Reconoces el número? ¡Es justo la meta SMART del plan! Con eso cubres los costos considerados. Ojo, que cubrir costos no asegura tener efectivo a la mano: eso es liquidez.','sorpresa'],
+ 30:['18,000 de ingresos, menos 10,500 variables, menos 6,000 fijos, dejan S/ 1,500. Son 300 unidades por encima del equilibrio, a 5 soles cada una. Cuando dos caminos llegan al mismo número, sonríe.','animar'],
+ 31:['64 entre 800, por 100, da 8% de conversión. Léelo junto con margen, calidad del tráfico y recurrencia. Un indicador solo es un músico solo: suena, pero le falta la banda.','senalar'],
+ 32:['Un negocio peruano, tres datos del contexto y un FODA cruzado de verdad. Salgan con segmento y posicionamiento. Cada decisión debe poder responder a la pregunta más incómoda y más útil: «¿y cómo lo sabes?».','animar'],
+ 33:['Una acción por cada P, con responsable, dentro de 12 semanas y un presupuesto. Al terminar, léanlo de corrido y busquen contradicciones. Mejor que las encuentre su equipo y no el comité.','senalar'],
+ 34:['Hoy defienden su plan ante el comité: costos, margen, equilibrio y 4 KPI. Preparen los riesgos y un plan de contingencia. Y si no saben algo, digan «lo averiguamos». Suena mucho mejor que inventar con seguridad.','pensar']
+ }}
+// fin 16
 };
