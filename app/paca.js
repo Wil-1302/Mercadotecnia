@@ -263,4 +263,48 @@ frases:{
  },
  despues:{32:['Buen hábito para el examen: distingue lo que pasa muchas veces de lo que pasa en toda compra. Esa diferencia define más de una respuesta.','guino']}}
 // fin 6
+,
+// sesión 7
+7:{
+ inicio:['¡Bienvenida sea la gente distinta! Hoy aprendemos a formar grupos dentro de un mercado, con criterio y sin prejuicios. Te cuento lo esencial.','saludar'],
+ cierre:['¡Eso es! Gente distinta piensa y compra distinto, y ahora tú sabes por qué. Clasifica variables en el laboratorio y después saca pecho en el examen.','celebrar'],
+ d:{
+ 2:['Todos piden café, pero cada quien viene por su propio motivo: rapidez, precio o ambiente. Ese motivo es lo que diferencia a los grupos. Imagina quién es quién, pero anótalo como hipótesis, no como verdad.','pensar'],
+ 3:['Heterogéneo quiere decir mezclado, como cajón de medias después de lavar. Segmentar es juntar las que se parecen: características, necesidades o respuestas en común. La academia separó a profesionales de noche y escolares de reforzamiento.','reir'],
+ 4:['De grande a chico: el mercado es toda la gente con esa necesidad, el segmento es un subgrupo con rasgos comunes y el cliente es la persona u organización que compra. Un segmento nunca es una sola persona.','senalar'],
+ 5:['Tres usos: conocer necesidades distintas, adaptar producto, precio, canal y comunicación, y priorizar recursos. Si le hablas igual a todo el mundo, es como poner la misma canción en el velorio y en la boda.','senalar'],
+ 6:['Tres preguntas en fila. Segmentar: ¿qué grupos hay? Seleccionar: ¿a cuál atiendo? Posicionar: ¿cómo quiero que me perciban? Hoy nos quedamos en la primera. No te adelantes, que la 08 viene con lo suyo.','guino'],
+ 7:['Seis pasos en tres parejas: definir el mercado y elegir variables; recolectar datos y formar grupos; describir perfiles y verificar que sirvan. Es más fácil recordar tres parejas que seis solteros, pe.','senalar'],
+ 8:['Un criterio por pregunta. Geográfico: ¿dónde está? Demográfico: ¿qué características tiene? Psicográfico: ¿qué valora y cómo vive? Conductual: ¿qué hace al buscar, comprar y usar?','senalar'],
+ 9:['Palabras pista: país, distrito, barrio, clima, densidad, rural o urbano y accesibilidad. Quien vende paraguas lo sabe bien: en la selva le hacen fiesta y en el desierto lo miran con pena.','pensar'],
+ 10:['Tres zonas y tres decisiones: entrega inmediata en el centro, rutas programadas en la periferia y punto de recojo para la zona rural. Si dividir por ubicación no cambia ninguna decisión, solo pintaste un mapa.','senalar'],
+ 11:['Palabras pista: edad, etapa de vida, ocupación, educación, ingresos y hogar. Pero ojo: la edad sola no explica los gustos. Conozco abuelitas que te ganan en videojuegos.','pensar'],
+ 12:['La variable es la ocupación o etapa de vida. Quien estudia de día puede ir en la mañana; quien trabaja necesita la noche. El mismo instituto, dos horarios, y nadie bostezando en primera fila. Bien chévere.','guino'],
+ 13:['Palabras pista: valores, estilo de vida, intereses, prioridades y aspiraciones. Se averigua con entrevistas o encuestas, no adivinando por la edad. Mirarle la cara a alguien no es método de investigación.','senalar'],
+ 14:['Treinta años los dos y presupuesto parecido, pero uno quiere subir al nevado y el otro no se levanta de la hamaca. Lo que los separa es el estilo de vida y el beneficio que buscan: psicográfico.','sorpresa'],
+ 15:['Palabras pista: frecuencia, ocasión, canal, lealtad, sensibilidad a promociones y beneficio buscado. Aquí no importa quién dices ser, sino qué haces. Los hechos hablan, y el historial de compras también.','senalar'],
+ 16:['Reponer medicinas cada mes no es lo mismo que comprar una crema de vez en cuando. Frecuencia y ocasión separan los grupos. Y el recordatorio debe ser voluntario: ayudar sí, acosar no.','pensar'],
+ 17:['La variable es la pregunta: ¿cada cuánto compras? La categoría es la respuesta: mucho, poco o casi nada. El segmento es el grupo ya descrito, con lo que valora. Y casi siempre conviene cruzar varias variables.','guino'],
+ 18:['Mira cómo se afina la foto: con solo «trabajadores» sale borrosa; si agregas ciudad, edad y cuántas veces piden por app, al toque se les ve la cara. Geografía, demografía y conducta juntas dan perfiles más precisos.','animar'],
+ 19:['En B2B no preguntas por signo zodiacal: preguntas por sector, tamaño, localización, volumen, tecnología y necesidades técnicas. Una constructora chica y una gran mina compran cascos de formas muy distintas.','senalar'],
+ 20:['Primarias son las que recoges tú, como encuestas y entrevistas. Secundarias ya existen, como un informe del INEI. Internas están en tu empresa, como ventas y CRM. Y los datos ajenos se cuidan como celular prestado.','senalar'],
+ 21:['Buenas preguntas: claras, sin empujar la respuesta, con consentimiento y pidiendo solo lo necesario. «¿Verdad que le encanta nuestro servicio?» no es pregunta, es pedir un abrazo.','pensar'],
+ 22:['Netflix personaliza para cada persona, y eso no es lo mismo que formar grupos fijos. Ahora piensa en conductas: ¿qué hace la gente en la plataforma que te serviría para diseñar una campaña?','pensar'],
+ 23:['Sirve para conversar sobre frecuencia, ocasión, relación con la marca y beneficios buscados. Pero no inventes cuáles son sus segmentos internos: si no hay evidencia pública, dilo así, con toda dignidad.','guino'],
+ 24:['Categoría explorada, recurrencia y canal son variables que se pueden observar. Ahora la pregunta de fondo: tú también has llenado pestañas mirando cosas. ¿Siempre terminaste comprando? Piensa por qué.','pensar'],
+ 25:['Patrimonio, trekking y comodidad familiar: tres motivos para viajar. Son hipotéticos, así que falta investigar interés, presupuesto, temporada y canales. Comprar cincuenta carpas antes de preguntar es aventura extrema, pero financiera.','senalar'],
+ 26:['Aquí van cuatro: medible, accesible, sustancial y diferenciable. O sea, lo puedo contar, lo puedo alcanzar, vale la pena por tamaño o valor y responde distinto. El quinto viene en la siguiente.','senalar'],
+ 27:['Accionable: ¿tengo recursos y capacidad para ofrecerle algo útil? Un segmento lejano puede ser lindísimo, pero sin forma de llegarle es un amor platónico.','pensar'],
+ 28:['A tiene más gente, pero B gana en interesados: 250 contra 200. Más bulto no es más interés. Y todavía no hables de rentabilidad, que faltan los costos y la conversión.','sorpresa'],
+ 29:['El mismo mercado y dos motivos. Los estudiantes buscan su primera certificación, con buen precio y horario flexible. Los profesionales quieren aplicar ya lo aprendido y en modalidad híbrida. Un solo aviso para ambos sería hablarle a la pared.','guino'],
+ 30:['Es la ficha completa: nombre, geografía, demografía, psicografía, conducta, necesidad y fuente. El «Profesional nocturno» casi parece superhéroe: trabaja de día, estudia dos noches y necesita que las clases queden grabadas.','animar'],
+ 31:['Tres resbalones clásicos: estereotipos, supuestos disfrazados de datos y confundir segmentar con elegir. «Todos los jóvenes compran online» se cae con un solo primo que paga en efectivo y pide su vuelto.','cabeza'],
+ 32:['Doce variables sueltas y cuatro casas donde guardarlas. Pregúntate en cada una: ¿habla de dónde está, de cómo es, de qué piensa o de qué hace? Discutan las dudosas y anoten la razón.','pensar'],
+ 33:['Escojan un negocio que puedan visitar y armen tres perfiles con al menos dos criterios cada uno. Pónganle nombre a cada perfil para recordarlo. Y anoten de dónde salió cada dato, no de la imaginación del grupo.','animar'],
+ 34:['Pongan nota de 1 a 5 a cada requisito, como jurado de concurso de baile, pero explicando el porqué. Si no saben un dato, escriban que falta. Un «no sabemos todavía» honesto también es un hallazgo.','senalar'],
+ 35:['Causa, aquí hay tres clientes y un estante lleno de zapatillas. Para cada grupo busca dos variables y el beneficio que persigue. Después piensa qué dato te probaría que de verdad son diferentes.','pensar'],
+ 36:['Personas por porcentaje de interés, en cada grupo. Compara los dos resultados y no le des la medalla solo al de más interesados: explica qué información falta antes de elegir.','senalar'],
+ 37:['De cinco a siete páginas, con matriz, 4 fuentes y APA 7. Busca tres segmentos de un negocio real y propón uno como candidato, con razones. Empieza por hablar con quien atiende: en diez minutos te cuenta media tarea.','animar']
+ }}
+// fin 7
 };
