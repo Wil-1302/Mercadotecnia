@@ -18,11 +18,11 @@ const lineas=(n,q,fr)=>{const s=S[n],P=PACA[n]||{},gist=s.gist.map((t,i)=>({r:'g
  const x=q.x,p=paca(n,x.n),h={r:'h',t:punto(x.t)},pl=p?[{r:'p',t:p[0],g:p[1]}]:[];
  if(x.vf)return[h,...pl,...s.vf[x.n].map((z,i)=>({r:'v'+i,t:z[0]}))];
  return[h,...(x.k?[{r:'k',t:x.k}]:[]),...x.c.map(([a,b],i)=>({r:'c'+i,t:(a&&!/^\d$/.test(a)?cap(a)+(b?': ':''):'')+b})),...(x.b?[{r:'b',t:x.b}]:[]),...pl]};
-const RM='Respuesta modelo.';
+const RM='Respuesta modelo.',nota=(k,n)=>`Acertaste ${k} de ${n}.`;
 // todos los textos que puede narrar una sesión; la 0 son las reacciones, comunes a todas
 const todas=n=>{if(!+n)return[...Object.values(PACA.frases).flat().map(x=>x[0]),RM];const s=S[n],o=[];
- for(const q of pasos(n)){lineas(n,q,PACA.frases.pausa[0]).forEach(l=>l.r==='p'&&q.k==='q'||o.push(l.t));if(q.k==='q')o.push(s.mc[+q.id.split('-')[2]][2]);const d=q.x?.n;if(d&&s.ans?.[d])o.push(s.ans[d]);if(d&&PACA[n]?.despues?.[d])o.push(PACA[n].despues[d][0])}
+ for(const q of pasos(n)){lineas(n,q,PACA.frases.pausa[0]).forEach(l=>l.r==='p'&&q.k==='q'||o.push(l.t));if(q.k==='q')o.push(s.mc[+q.id.split('-')[2]][2]);const d=q.x?.n;if(d&&s.ans?.[d])o.push(s.ans[d]);if(q.x?.vf){const v=s.vf[d].length;for(let k=0;k<=v;k++)o.push(nota(k,v))}if(d&&PACA[n]?.despues?.[d])o.push(PACA[n].despues[d][0])}
  s.fc.forEach(c=>o.push(ficha(c[0]),c[1]));return o};
 const ult={};const frase=k=>{const a=PACA.frases[k];let i;do i=Math.random()*a.length|0;while(a.length>1&&i===ult[k]);ult[k]=i;return a[i]};
-window.GUION={cap,hash,pasos,lineas,todas,frase,ficha,RM,clave:t=>hash(say(t)||'.')};
+window.GUION={cap,hash,pasos,lineas,todas,frase,ficha,RM,nota,clave:t=>hash(say(t)||'.')};
 }
